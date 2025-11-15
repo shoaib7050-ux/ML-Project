@@ -69,7 +69,7 @@ const Index = () => {
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.4, duration: 0.6 }}
               >
-                Predict Student Outcomes
+                AI-Powered Student Outcome
               </motion.span>
               <br />
               <motion.span 
@@ -78,7 +78,7 @@ const Index = () => {
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.6, duration: 0.6 }}
               >
-                in Seconds
+                Predictions in Seconds
               </motion.span>
             </motion.h1>
             
