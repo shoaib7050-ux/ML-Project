@@ -1,0 +1,36 @@
+/* Chat message styling to prevent overflow */
+.chat-message {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  hyphens: auto;
+}
+
+.chat-message p {
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+/* Ensure long URLs and text break properly */
+.chat-message a,
+.chat-message code {
+  word-break: break-all;
+}
+
+/* Scrollable container */
+.chat-scroll-area {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Message bubble constraints */
+.message-bubble {
+  max-width: 75%;
+  min-width: 100px;
+}
+
+@media (max-width: 768px) {
+  .message-bubble {
+    max-width: 85%;
+  }
+}

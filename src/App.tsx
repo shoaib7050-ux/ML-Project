@@ -10,6 +10,7 @@ import Index from "./pages/Index";
 import Predict from "./pages/Predict";
 import Dashboard from "./pages/Dashboard";
 import Simulate from "./pages/Simulate";
+import WhatIf from "./pages/WhatIf";
 import History from "./pages/History";
 import NotFound from "./pages/NotFound";
 
@@ -30,6 +31,7 @@ const App = () => (
                 <Route path="/predict" element={<Predict />} />
                 <Route path="/dashboard" element={<Dashboard />} />
                 <Route path="/simulate" element={<Simulate />} />
+                <Route path="/what-if" element={<WhatIf />} />
                 <Route path="/history" element={<History />} />
                 {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
                 <Route path="*" element={<NotFound />} />

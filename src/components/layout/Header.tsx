@@ -12,7 +12,7 @@ export function Header() {
     { to: "/", label: "Home" },
     { to: "/predict", label: "Predictor" },
     { to: "/dashboard", label: "Dashboard" },
-    { to: "/simulate", label: "What-If" },
+    { to: "/what-if", label: "AI Assistant" },
     { to: "/history", label: "History" },
   ];
 

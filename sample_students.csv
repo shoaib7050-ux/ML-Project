@@ -1,0 +1,11 @@
+student_id,student_name,email,weekly_self_study_hours,attendance_percentage,assignments_submitted,class_participation,total_score
+1,zara i.,zara@example.com,11.2,50.9,6,6.0,82.9
+2,shabuu t.,shabuu@example.com,28.5,65.7,5,3.6,71.1
+3,ravi z.,ravi@example.com,22.0,75.1,1,0.1,40.1
+4,gor r.,gor@example.com,18.0,99.5,8,5.6,100.0
+5,faizan o.,faizan@example.com,4.7,78.7,8,9.0,81.4
+6,lisa x.,lisa@example.com,4.7,63.5,3,5.3,75.8
+7,ales i.,ales@example.com,1.7,58.2,6,7.8,82.1
+8,nancy s.,nancy@example.com,26.0,51.4,0,1.6,54.3
+9,tot q.,tot@example.com,18.0,42.2,5,1.4,59.3
+10,mike j.,mike@example.com,15.0,80.0,12,7.0,75.0

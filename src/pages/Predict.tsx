@@ -3,7 +3,6 @@ import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Slider } from "@/components/ui/slider";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
 import { AlertCircle, CheckCircle2, TrendingUp, TrendingDown } from "lucide-react";
@@ -26,11 +25,11 @@ const Predict = () => {
   const [formData, setFormData] = useState({
     studentId: "",
     name: "",
-    attendance: 75,
-    studyHours: 10,
-    internalMarks: 70,
-    assignments: 8,
-    participation: 7,
+    weekly_self_study_hours: 12.0,
+    attendance_percentage: 75.0,
+    assignments_submitted: 15,
+    class_participation: 7.0,
+    total_score: 70.0,
     gender: "",
     cohort: "",
   });
@@ -43,15 +42,15 @@ const Predict = () => {
     setTimeout(() => {
       // Mock prediction result
       const mockResult: PredictionResult = {
-        prediction: formData.attendance >= 70 && formData.studyHours >= 8 ? "Pass" : "Fail",
-        probability: formData.attendance >= 70 && formData.studyHours >= 8 ? 0.87 : 0.34,
+        prediction: formData.attendance_percentage >= 70 && formData.weekly_self_study_hours >= 8 ? "Pass" : "Fail",
+        probability: formData.attendance_percentage >= 70 && formData.weekly_self_study_hours >= 8 ? 0.87 : 0.34,
         confidence: "high",
         shapValues: [
-          { feature: "Attendance", value: formData.attendance >= 70 ? 0.25 : -0.32 },
-          { feature: "Study Hours", value: formData.studyHours >= 8 ? 0.18 : -0.24 },
-          { feature: "Internal Marks", value: formData.internalMarks >= 60 ? 0.15 : -0.18 },
+          { feature: "Attendance Percentage", value: formData.attendance_percentage >= 70 ? 0.25 : -0.32 },
+          { feature: "Weekly Self-Study Hours", value: formData.weekly_self_study_hours >= 8 ? 0.18 : -0.24 },
+          { feature: "Total Score", value: formData.total_score >= 60 ? 0.15 : -0.18 },
         ],
-        explanation: formData.attendance >= 70 
+        explanation: formData.attendance_percentage >= 70 
           ? "Strong attendance (75%) and consistent study habits are key positive indicators."
           : "Low attendance and insufficient study time are primary risk factors.",
       };
@@ -100,78 +99,88 @@ const Predict = () => {
             </div>
 
             <div className="space-y-2">
-              <Label htmlFor="attendance">
-                Attendance: {formData.attendance}%
+              <Label htmlFor="attendance_percentage">
+                Attendance Percentage
               </Label>
-              <Slider
-                id="attendance"
+              <Input
+                id="attendance_percentage"
+                type="number"
                 min={0}
                 max={100}
-                step={1}
-                value={[formData.attendance]}
-                onValueChange={(value) => setFormData({ ...formData, attendance: value[0] })}
+                step={0.1}
+                placeholder="e.g., 75.5"
+                value={formData.attendance_percentage}
+                onChange={(e) => setFormData({ ...formData, attendance_percentage: parseFloat(e.target.value) || 0 })}
               />
-              <p className="text-xs text-muted-foreground">Percentage of classes attended</p>
+              <p className="text-xs text-muted-foreground">Percentage of classes attended (0.0 to 100.0)</p>
             </div>
 
             <div className="space-y-2">
-              <Label htmlFor="studyHours">
-                Study Hours per Week: {formData.studyHours}
+              <Label htmlFor="weekly_self_study_hours">
+                Weekly Self-Study Hours
               </Label>
-              <Slider
-                id="studyHours"
+              <Input
+                id="weekly_self_study_hours"
+                type="number"
                 min={0}
                 max={40}
-                step={1}
-                value={[formData.studyHours]}
-                onValueChange={(value) => setFormData({ ...formData, studyHours: value[0] })}
+                step={0.1}
+                placeholder="e.g., 12.0"
+                value={formData.weekly_self_study_hours}
+                onChange={(e) => setFormData({ ...formData, weekly_self_study_hours: parseFloat(e.target.value) || 0 })}
               />
-              <p className="text-xs text-muted-foreground">Average weekly study time outside class</p>
+              <p className="text-xs text-muted-foreground">Hours spent studying per week outside class (0.0 to 40.0)</p>
             </div>
 
             <div className="space-y-2">
-              <Label htmlFor="internalMarks">
-                Internal Marks: {formData.internalMarks}
+              <Label htmlFor="assignments_submitted">
+                Assignments Submitted
               </Label>
-              <Slider
-                id="internalMarks"
+              <Input
+                id="assignments_submitted"
+                type="number"
+                min={0}
+                max={20}
+                step={1}
+                placeholder="e.g., 15"
+                value={formData.assignments_submitted}
+                onChange={(e) => setFormData({ ...formData, assignments_submitted: parseInt(e.target.value) || 0 })}
+              />
+              <p className="text-xs text-muted-foreground">Number of assignments submitted out of 20 total</p>
+            </div>
+
+            <div className="space-y-2">
+              <Label htmlFor="class_participation">
+                Class Participation Score
+              </Label>
+              <Input
+                id="class_participation"
+                type="number"
+                min={0}
+                max={10}
+                step={0.1}
+                placeholder="e.g., 7.0"
+                value={formData.class_participation}
+                onChange={(e) => setFormData({ ...formData, class_participation: parseFloat(e.target.value) || 0 })}
+              />
+              <p className="text-xs text-muted-foreground">Class engagement rating (0.0 to 10.0)</p>
+            </div>
+
+            <div className="space-y-2">
+              <Label htmlFor="total_score">
+                Total Score
+              </Label>
+              <Input
+                id="total_score"
+                type="number"
                 min={0}
                 max={100}
-                step={1}
-                value={[formData.internalMarks]}
-                onValueChange={(value) => setFormData({ ...formData, internalMarks: value[0] })}
+                step={0.1}
+                placeholder="e.g., 70.0"
+                value={formData.total_score}
+                onChange={(e) => setFormData({ ...formData, total_score: parseFloat(e.target.value) || 0 })}
               />
-              <p className="text-xs text-muted-foreground">Mid-term exam scores</p>
-            </div>
-
-            <div className="space-y-2">
-              <Label htmlFor="assignments">
-                Assignments Submitted: {formData.assignments}
-              </Label>
-              <Slider
-                id="assignments"
-                min={0}
-                max={10}
-                step={1}
-                value={[formData.assignments]}
-                onValueChange={(value) => setFormData({ ...formData, assignments: value[0] })}
-              />
-              <p className="text-xs text-muted-foreground">Out of 10 total assignments</p>
-            </div>
-
-            <div className="space-y-2">
-              <Label htmlFor="participation">
-                Participation Score: {formData.participation}
-              </Label>
-              <Slider
-                id="participation"
-                min={0}
-                max={10}
-                step={1}
-                value={[formData.participation]}
-                onValueChange={(value) => setFormData({ ...formData, participation: value[0] })}
-              />
-              <p className="text-xs text-muted-foreground">Class engagement rating (0-10)</p>
+              <p className="text-xs text-muted-foreground">Overall academic score or grade (0.0 to 100.0)</p>
             </div>
 
             <div className="grid grid-cols-2 gap-4">

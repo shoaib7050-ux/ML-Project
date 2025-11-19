@@ -1,0 +1,59 @@
+================================================================================
+FAIRNESS ANALYSIS
+================================================================================
+
+GENDER Analysis:
+----------------------------------------
+
+  Male:
+    Sample size: 93
+    Accuracy: 0.8387
+    Prediction distribution:
+      Class 0: 76.34%
+      Class 3: 13.98%
+      Class 2: 9.68%
+
+  Female:
+    Sample size: 96
+    Accuracy: 0.8229
+    Prediction distribution:
+      Class 0: 73.96%
+      Class 2: 14.58%
+      Class 3: 11.46%
+
+  Other:
+    Sample size: 11
+    Accuracy: 0.7273
+    Prediction distribution:
+      Class 0: 72.73%
+      Class 2: 18.18%
+      Class 3: 9.09%
+
+SOCIOECONOMIC_STATUS Analysis:
+----------------------------------------
+
+  Medium:
+    Sample size: 96
+    Accuracy: 0.8333
+    Prediction distribution:
+      Class 0: 76.04%
+      Class 2: 13.54%
+      Class 3: 10.42%
+
+  Low:
+    Sample size: 61
+    Accuracy: 0.8525
+    Prediction distribution:
+      Class 0: 68.85%
+      Class 3: 18.03%
+      Class 2: 13.11%
+
+  High:
+    Sample size: 43
+    Accuracy: 0.7674
+    Prediction distribution:
+      Class 0: 81.40%
+      Class 2: 9.30%
+      Class 3: 9.30%
+
+================================================================================

@@ -22,3 +22,42 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# ML Models and Data
+backend/models/*.pkl
+backend/models/model_registry.json
+backend/models/metrics.json
+ml/student_data.csv
+ml/demo_samples.json
+ml/*.png
+ml/*.pdf
+
+# Database
+backend/*.db
+backend/predictions.db
+backend/prediction_history.json
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
+.vitest/
+
+# Build
+/build
