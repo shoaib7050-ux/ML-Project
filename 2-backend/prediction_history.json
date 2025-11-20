@@ -1,672 +1,6 @@
 [
   {
     "features": {
-      "weekly_self_study_hours": 18.5,
-      "attendance_percentage": 95.6,
-      "assignments_submitted": 2,
-      "class_participation": 3.8,
-      "total_score": 97.9
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.67,
-      "confidence": 0.67,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (97.9), which has a positive impact. Also important: attendance_percentage (95.6).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.9790000000000001,
-          "value": 97.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.956,
-          "value": 95.6,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.185,
-          "value": 18.5,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:01.712920"
-    },
-    "timestamp": "2025-11-20T05:11:01.712920"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 0.0,
-      "attendance_percentage": 80.0,
-      "assignments_submitted": 0,
-      "class_participation": 1.0,
-      "total_score": 83.9
-    },
-    "prediction": {
-      "prediction": "1",
-      "probability": 0.79,
-      "confidence": 0.79,
-      "explanation": "Predicted performance: 1. The most influential factor is total_score (83.9), which has a positive impact. Also important: attendance_percentage (80.0).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.8390000000000001,
-          "value": 83.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8,
-          "value": 80.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.01,
-          "value": 1.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:01.910586"
-    },
-    "timestamp": "2025-11-20T05:11:01.910586"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 19.5,
-      "attendance_percentage": 86.3,
-      "assignments_submitted": 8,
-      "class_participation": 5.3,
-      "total_score": 100.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.69,
-      "confidence": 0.69,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (86.3).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.863,
-          "value": 86.3,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.195,
-          "value": 19.5,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:02.090863"
-    },
-    "timestamp": "2025-11-20T05:11:02.090863"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 25.7,
-      "attendance_percentage": 70.2,
-      "assignments_submitted": 7,
-      "class_participation": 7.0,
-      "total_score": 100.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.58,
-      "confidence": 0.58,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (70.2).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.7020000000000001,
-          "value": 70.2,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.257,
-          "value": 25.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:02.264749"
-    },
-    "timestamp": "2025-11-20T05:11:02.264749"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 13.4,
-      "attendance_percentage": 81.9,
-      "assignments_submitted": 5,
-      "class_participation": 6.9,
-      "total_score": 92.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.79,
-      "confidence": 0.79,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (92.0), which has a positive impact. Also important: attendance_percentage (81.9).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.92,
-          "value": 92.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8190000000000001,
-          "value": 81.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.134,
-          "value": 13.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:02.435959"
-    },
-    "timestamp": "2025-11-20T05:11:02.435959"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 13.4,
-      "attendance_percentage": 65.1,
-      "assignments_submitted": 6,
-      "class_participation": 5.0,
-      "total_score": 97.5
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.5,
-      "confidence": 0.5,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (97.5), which has a positive impact. Also important: attendance_percentage (65.1).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.975,
-          "value": 97.5,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.6509999999999999,
-          "value": 65.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.134,
-          "value": 13.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:02.628988"
-    },
-    "timestamp": "2025-11-20T05:11:02.628988"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 26.1,
-      "attendance_percentage": 81.8,
-      "assignments_submitted": 3,
-      "class_participation": 5.9,
-      "total_score": 100.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.71,
-      "confidence": 0.71,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (81.8).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.818,
-          "value": 81.8,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.261,
-          "value": 26.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:02.812006"
-    },
-    "timestamp": "2025-11-20T05:11:02.812006"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 20.4,
-      "attendance_percentage": 100.0,
-      "assignments_submitted": 4,
-      "class_participation": 4.0,
-      "total_score": 96.1
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.63,
-      "confidence": 0.63,
-      "explanation": "Predicted performance: 0. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (96.1).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.961,
-          "value": 96.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.204,
-          "value": 20.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:02.990962"
-    },
-    "timestamp": "2025-11-20T05:11:02.990962"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.7,
-      "attendance_percentage": 100.0,
-      "assignments_submitted": 1,
-      "class_participation": 8.2,
-      "total_score": 69.8
-    },
-    "prediction": {
-      "prediction": "3",
-      "probability": 0.97,
-      "confidence": 0.97,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (69.8).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.698,
-          "value": 69.8,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.11699999999999999,
-          "value": 11.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:03.188039"
-    },
-    "timestamp": "2025-11-20T05:11:03.188039"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 18.8,
-      "attendance_percentage": 67.6,
-      "assignments_submitted": 7,
-      "class_participation": 6.0,
-      "total_score": 80.3
-    },
-    "prediction": {
-      "prediction": "1",
-      "probability": 0.87,
-      "confidence": 0.87,
-      "explanation": "Predicted performance: 1. The most influential factor is total_score (80.3), which has a positive impact. Also important: attendance_percentage (67.6).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.8029999999999999,
-          "value": 80.3,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.6759999999999999,
-          "value": 67.6,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.188,
-          "value": 18.8,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:03.388131"
-    },
-    "timestamp": "2025-11-20T05:11:03.388131"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.8,
-      "attendance_percentage": 82.3,
-      "assignments_submitted": 5,
-      "class_participation": 4.6,
-      "total_score": 0.0
-    },
-    "prediction": {
-      "prediction": "4",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 4. The most influential factor is attendance_percentage (82.3), which has a positive impact. Also important: weekly_self_study_hours (11.8).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.823,
-          "value": 82.3,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.11800000000000001,
-          "value": 11.8,
-          "impact": "negative"
-        },
-        {
-          "feature": "assignments_submitted",
-          "importance": 0.05,
-          "value": 5.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:03.597227"
-    },
-    "timestamp": "2025-11-20T05:11:03.597227"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.7,
-      "attendance_percentage": 75.9,
-      "assignments_submitted": 8,
-      "class_participation": 7.6,
-      "total_score": 72.5
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (75.9), which has a positive impact. Also important: total_score (72.5).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.759,
-          "value": 75.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.725,
-          "value": 72.5,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.11699999999999999,
-          "value": 11.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:03.796333"
-    },
-    "timestamp": "2025-11-20T05:11:03.796333"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 16.7,
-      "attendance_percentage": 77.9,
-      "assignments_submitted": 9,
-      "class_participation": 2.5,
-      "total_score": 95.2
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.67,
-      "confidence": 0.67,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (95.2), which has a positive impact. Also important: attendance_percentage (77.9).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.9520000000000001,
-          "value": 95.2,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.779,
-          "value": 77.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.16699999999999998,
-          "value": 16.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:04.002413"
-    },
-    "timestamp": "2025-11-20T05:11:04.002413"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 1.6,
-      "attendance_percentage": 92.1,
-      "assignments_submitted": 6,
-      "class_participation": 5.7,
-      "total_score": 60.9
-    },
-    "prediction": {
-      "prediction": "3",
-      "probability": 0.97,
-      "confidence": 0.97,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (92.1), which has a positive impact. Also important: total_score (60.9).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.9209999999999999,
-          "value": 92.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.609,
-          "value": 60.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "assignments_submitted",
-          "importance": 0.06,
-          "value": 6.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:04.199525"
-    },
-    "timestamp": "2025-11-20T05:11:04.199525"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 2.9,
-      "attendance_percentage": 90.7,
-      "assignments_submitted": 1,
-      "class_participation": 5.4,
-      "total_score": 52.1
-    },
-    "prediction": {
-      "prediction": "4",
-      "probability": 0.99,
-      "confidence": 0.99,
-      "explanation": "Predicted performance: 4. The most influential factor is attendance_percentage (90.7), which has a positive impact. Also important: total_score (52.1).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.907,
-          "value": 90.7,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.521,
-          "value": 52.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.054000000000000006,
-          "value": 5.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:04.395629"
-    },
-    "timestamp": "2025-11-20T05:11:04.395629"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.1,
-      "attendance_percentage": 87.4,
-      "assignments_submitted": 5,
-      "class_participation": 3.9,
-      "total_score": 73.5
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 0.97,
-      "confidence": 0.97,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (87.4), which has a positive impact. Also important: total_score (73.5).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8740000000000001,
-          "value": 87.4,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.735,
-          "value": 73.5,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.111,
-          "value": 11.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:04.597729"
-    },
-    "timestamp": "2025-11-20T05:11:04.597729"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 7.9,
-      "attendance_percentage": 85.9,
-      "assignments_submitted": 2,
-      "class_participation": 7.7,
-      "total_score": 63.0
-    },
-    "prediction": {
-      "prediction": "3",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (85.9), which has a positive impact. Also important: total_score (63.0).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8590000000000001,
-          "value": 85.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.63,
-          "value": 63.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.079,
-          "value": 7.9,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:04.791831"
-    },
-    "timestamp": "2025-11-20T05:11:04.791831"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 17.2,
-      "attendance_percentage": 74.0,
-      "assignments_submitted": 3,
-      "class_participation": 8.1,
-      "total_score": 0.0
-    },
-    "prediction": {
-      "prediction": "4",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 4. The most influential factor is attendance_percentage (74.0), which has a positive impact. Also important: weekly_self_study_hours (17.2).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.74,
-          "value": 74.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.172,
-          "value": 17.2,
-          "impact": "negative"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.081,
-          "value": 8.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:04.991934"
-    },
-    "timestamp": "2025-11-20T05:11:04.991934"
-  },
-  {
-    "features": {
       "weekly_self_study_hours": 8.6,
       "attendance_percentage": 100.0,
       "assignments_submitted": 6,
@@ -674,2230 +8,10 @@
       "total_score": 75.4
     },
     "prediction": {
-      "prediction": "2",
-      "probability": 0.99,
-      "confidence": 0.99,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (75.4).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.754,
-          "value": 75.4,
-          "impact": "positive"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.09,
-          "value": 9.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:05.185506"
-    },
-    "timestamp": "2025-11-20T05:11:05.185506"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 5.1,
-      "attendance_percentage": 91.4,
-      "assignments_submitted": 4,
-      "class_participation": 4.5,
-      "total_score": 57.9
-    },
-    "prediction": {
-      "prediction": "4",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 4. The most influential factor is attendance_percentage (91.4), which has a positive impact. Also important: total_score (57.9).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.914,
-          "value": 91.4,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.579,
-          "value": 57.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.051,
-          "value": 5.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T05:11:05.393123"
-    },
-    "timestamp": "2025-11-20T05:11:05.393123"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 18.5,
-      "attendance_percentage": 95.6,
-      "assignments_submitted": 2,
-      "class_participation": 3.8,
-      "total_score": 97.9
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.67,
-      "confidence": 0.67,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (97.9), which has a positive impact. Also important: attendance_percentage (95.6).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.9790000000000001,
-          "value": 97.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.956,
-          "value": 95.6,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.185,
-          "value": 18.5,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:08.582552"
-    },
-    "timestamp": "2025-11-20T09:05:08.582552"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 0.0,
-      "attendance_percentage": 80.0,
-      "assignments_submitted": 0,
-      "class_participation": 1.0,
-      "total_score": 83.9
-    },
-    "prediction": {
-      "prediction": "1",
-      "probability": 0.79,
-      "confidence": 0.79,
-      "explanation": "Predicted performance: 1. The most influential factor is total_score (83.9), which has a positive impact. Also important: attendance_percentage (80.0).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.8390000000000001,
-          "value": 83.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8,
-          "value": 80.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.01,
-          "value": 1.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:08.836654"
-    },
-    "timestamp": "2025-11-20T09:05:08.836654"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 19.5,
-      "attendance_percentage": 86.3,
-      "assignments_submitted": 8,
-      "class_participation": 5.3,
-      "total_score": 100.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.69,
-      "confidence": 0.69,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (86.3).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.863,
-          "value": 86.3,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.195,
-          "value": 19.5,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:09.091249"
-    },
-    "timestamp": "2025-11-20T09:05:09.091249"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 25.7,
-      "attendance_percentage": 70.2,
-      "assignments_submitted": 7,
-      "class_participation": 7.0,
-      "total_score": 100.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.58,
-      "confidence": 0.58,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (70.2).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.7020000000000001,
-          "value": 70.2,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.257,
-          "value": 25.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:09.340943"
-    },
-    "timestamp": "2025-11-20T09:05:09.340943"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 13.4,
-      "attendance_percentage": 81.9,
-      "assignments_submitted": 5,
-      "class_participation": 6.9,
-      "total_score": 92.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.79,
-      "confidence": 0.79,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (92.0), which has a positive impact. Also important: attendance_percentage (81.9).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.92,
-          "value": 92.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8190000000000001,
-          "value": 81.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.134,
-          "value": 13.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:09.600420"
-    },
-    "timestamp": "2025-11-20T09:05:09.600420"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 13.4,
-      "attendance_percentage": 65.1,
-      "assignments_submitted": 6,
-      "class_participation": 5.0,
-      "total_score": 97.5
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.5,
-      "confidence": 0.5,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (97.5), which has a positive impact. Also important: attendance_percentage (65.1).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.975,
-          "value": 97.5,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.6509999999999999,
-          "value": 65.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.134,
-          "value": 13.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:09.851495"
-    },
-    "timestamp": "2025-11-20T09:05:09.851495"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 26.1,
-      "attendance_percentage": 81.8,
-      "assignments_submitted": 3,
-      "class_participation": 5.9,
-      "total_score": 100.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.71,
-      "confidence": 0.71,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (81.8).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.818,
-          "value": 81.8,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.261,
-          "value": 26.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:10.105413"
-    },
-    "timestamp": "2025-11-20T09:05:10.105413"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 20.4,
-      "attendance_percentage": 100.0,
-      "assignments_submitted": 4,
-      "class_participation": 4.0,
-      "total_score": 96.1
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.63,
-      "confidence": 0.63,
-      "explanation": "Predicted performance: 0. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (96.1).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.961,
-          "value": 96.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.204,
-          "value": 20.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:10.351690"
-    },
-    "timestamp": "2025-11-20T09:05:10.351690"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.7,
-      "attendance_percentage": 100.0,
-      "assignments_submitted": 1,
-      "class_participation": 8.2,
-      "total_score": 69.8
-    },
-    "prediction": {
-      "prediction": "3",
-      "probability": 0.97,
-      "confidence": 0.97,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (69.8).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.698,
-          "value": 69.8,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.11699999999999999,
-          "value": 11.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:10.693914"
-    },
-    "timestamp": "2025-11-20T09:05:10.693914"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 18.8,
-      "attendance_percentage": 67.6,
-      "assignments_submitted": 7,
-      "class_participation": 6.0,
-      "total_score": 80.3
-    },
-    "prediction": {
-      "prediction": "1",
-      "probability": 0.87,
-      "confidence": 0.87,
-      "explanation": "Predicted performance: 1. The most influential factor is total_score (80.3), which has a positive impact. Also important: attendance_percentage (67.6).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.8029999999999999,
-          "value": 80.3,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.6759999999999999,
-          "value": 67.6,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.188,
-          "value": 18.8,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:10.916588"
-    },
-    "timestamp": "2025-11-20T09:05:10.916588"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.8,
-      "attendance_percentage": 82.3,
-      "assignments_submitted": 5,
-      "class_participation": 4.6,
-      "total_score": 0.0
-    },
-    "prediction": {
-      "prediction": "4",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 4. The most influential factor is attendance_percentage (82.3), which has a positive impact. Also important: weekly_self_study_hours (11.8).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.823,
-          "value": 82.3,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.11800000000000001,
-          "value": 11.8,
-          "impact": "negative"
-        },
-        {
-          "feature": "assignments_submitted",
-          "importance": 0.05,
-          "value": 5.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:11.147800"
-    },
-    "timestamp": "2025-11-20T09:05:11.147800"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.7,
-      "attendance_percentage": 75.9,
-      "assignments_submitted": 8,
-      "class_participation": 7.6,
-      "total_score": 72.5
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (75.9), which has a positive impact. Also important: total_score (72.5).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.759,
-          "value": 75.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.725,
-          "value": 72.5,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.11699999999999999,
-          "value": 11.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:11.384116"
-    },
-    "timestamp": "2025-11-20T09:05:11.384116"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 16.7,
-      "attendance_percentage": 77.9,
-      "assignments_submitted": 9,
-      "class_participation": 2.5,
-      "total_score": 95.2
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.67,
-      "confidence": 0.67,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (95.2), which has a positive impact. Also important: attendance_percentage (77.9).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.9520000000000001,
-          "value": 95.2,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.779,
-          "value": 77.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.16699999999999998,
-          "value": 16.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:11.636260"
-    },
-    "timestamp": "2025-11-20T09:05:11.636260"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 1.6,
-      "attendance_percentage": 92.1,
-      "assignments_submitted": 6,
-      "class_participation": 5.7,
-      "total_score": 60.9
-    },
-    "prediction": {
-      "prediction": "3",
-      "probability": 0.97,
-      "confidence": 0.97,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (92.1), which has a positive impact. Also important: total_score (60.9).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.9209999999999999,
-          "value": 92.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.609,
-          "value": 60.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "assignments_submitted",
-          "importance": 0.06,
-          "value": 6.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:11.884667"
-    },
-    "timestamp": "2025-11-20T09:05:11.884667"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 2.9,
-      "attendance_percentage": 90.7,
-      "assignments_submitted": 1,
-      "class_participation": 5.4,
-      "total_score": 52.1
-    },
-    "prediction": {
-      "prediction": "4",
-      "probability": 0.99,
-      "confidence": 0.99,
-      "explanation": "Predicted performance: 4. The most influential factor is attendance_percentage (90.7), which has a positive impact. Also important: total_score (52.1).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.907,
-          "value": 90.7,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.521,
-          "value": 52.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.054000000000000006,
-          "value": 5.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:12.135385"
-    },
-    "timestamp": "2025-11-20T09:05:12.135385"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.1,
-      "attendance_percentage": 87.4,
-      "assignments_submitted": 5,
-      "class_participation": 3.9,
-      "total_score": 73.5
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 0.97,
-      "confidence": 0.97,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (87.4), which has a positive impact. Also important: total_score (73.5).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8740000000000001,
-          "value": 87.4,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.735,
-          "value": 73.5,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.111,
-          "value": 11.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:12.368378"
-    },
-    "timestamp": "2025-11-20T09:05:12.368378"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 7.9,
-      "attendance_percentage": 85.9,
-      "assignments_submitted": 2,
-      "class_participation": 7.7,
-      "total_score": 63.0
-    },
-    "prediction": {
-      "prediction": "3",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (85.9), which has a positive impact. Also important: total_score (63.0).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8590000000000001,
-          "value": 85.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.63,
-          "value": 63.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.079,
-          "value": 7.9,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:12.610263"
-    },
-    "timestamp": "2025-11-20T09:05:12.610263"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 17.2,
-      "attendance_percentage": 74.0,
-      "assignments_submitted": 3,
-      "class_participation": 8.1,
-      "total_score": 0.0
-    },
-    "prediction": {
-      "prediction": "4",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 4. The most influential factor is attendance_percentage (74.0), which has a positive impact. Also important: weekly_self_study_hours (17.2).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.74,
-          "value": 74.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.172,
-          "value": 17.2,
-          "impact": "negative"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.081,
-          "value": 8.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:12.869324"
-    },
-    "timestamp": "2025-11-20T09:05:12.869324"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 8.6,
-      "attendance_percentage": 100.0,
-      "assignments_submitted": 6,
-      "class_participation": 9.0,
-      "total_score": 75.4
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 0.99,
-      "confidence": 0.99,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (75.4).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.754,
-          "value": 75.4,
-          "impact": "positive"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.09,
-          "value": 9.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:13.105384"
-    },
-    "timestamp": "2025-11-20T09:05:13.105384"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 5.1,
-      "attendance_percentage": 91.4,
-      "assignments_submitted": 4,
-      "class_participation": 4.5,
-      "total_score": 57.9
-    },
-    "prediction": {
-      "prediction": "4",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 4. The most influential factor is attendance_percentage (91.4), which has a positive impact. Also important: total_score (57.9).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.914,
-          "value": 91.4,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.579,
-          "value": 57.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.051,
-          "value": 5.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:05:13.337278"
-    },
-    "timestamp": "2025-11-20T09:05:13.337278"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 18.5,
-      "attendance_percentage": 95.6,
-      "assignments_submitted": 2,
-      "class_participation": 3.8,
-      "total_score": 97.9
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.67,
-      "confidence": 0.67,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (97.9), which has a positive impact. Also important: attendance_percentage (95.6).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.9790000000000001,
-          "value": 97.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.956,
-          "value": 95.6,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.185,
-          "value": 18.5,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:33.393711"
-    },
-    "timestamp": "2025-11-20T09:07:33.393711"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 0.0,
-      "attendance_percentage": 80.0,
-      "assignments_submitted": 0,
-      "class_participation": 1.0,
-      "total_score": 83.9
-    },
-    "prediction": {
-      "prediction": "1",
-      "probability": 0.79,
-      "confidence": 0.79,
-      "explanation": "Predicted performance: 1. The most influential factor is total_score (83.9), which has a positive impact. Also important: attendance_percentage (80.0).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.8390000000000001,
-          "value": 83.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8,
-          "value": 80.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.01,
-          "value": 1.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:33.672446"
-    },
-    "timestamp": "2025-11-20T09:07:33.672446"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 19.5,
-      "attendance_percentage": 86.3,
-      "assignments_submitted": 8,
-      "class_participation": 5.3,
-      "total_score": 100.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.69,
-      "confidence": 0.69,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (86.3).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.863,
-          "value": 86.3,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.195,
-          "value": 19.5,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:33.927355"
-    },
-    "timestamp": "2025-11-20T09:07:33.927355"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 25.7,
-      "attendance_percentage": 70.2,
-      "assignments_submitted": 7,
-      "class_participation": 7.0,
-      "total_score": 100.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.58,
-      "confidence": 0.58,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (70.2).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.7020000000000001,
-          "value": 70.2,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.257,
-          "value": 25.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:34.199934"
-    },
-    "timestamp": "2025-11-20T09:07:34.199934"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 13.4,
-      "attendance_percentage": 81.9,
-      "assignments_submitted": 5,
-      "class_participation": 6.9,
-      "total_score": 92.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.79,
-      "confidence": 0.79,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (92.0), which has a positive impact. Also important: attendance_percentage (81.9).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.92,
-          "value": 92.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8190000000000001,
-          "value": 81.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.134,
-          "value": 13.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:34.467033"
-    },
-    "timestamp": "2025-11-20T09:07:34.467033"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 13.4,
-      "attendance_percentage": 65.1,
-      "assignments_submitted": 6,
-      "class_participation": 5.0,
-      "total_score": 97.5
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.5,
-      "confidence": 0.5,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (97.5), which has a positive impact. Also important: attendance_percentage (65.1).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.975,
-          "value": 97.5,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.6509999999999999,
-          "value": 65.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.134,
-          "value": 13.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:34.713233"
-    },
-    "timestamp": "2025-11-20T09:07:34.713233"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 26.1,
-      "attendance_percentage": 81.8,
-      "assignments_submitted": 3,
-      "class_participation": 5.9,
-      "total_score": 100.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.71,
-      "confidence": 0.71,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (81.8).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.818,
-          "value": 81.8,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.261,
-          "value": 26.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:34.968223"
-    },
-    "timestamp": "2025-11-20T09:07:34.968223"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 20.4,
-      "attendance_percentage": 100.0,
-      "assignments_submitted": 4,
-      "class_participation": 4.0,
-      "total_score": 96.1
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.63,
-      "confidence": 0.63,
-      "explanation": "Predicted performance: 0. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (96.1).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.961,
-          "value": 96.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.204,
-          "value": 20.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:35.225049"
-    },
-    "timestamp": "2025-11-20T09:07:35.225049"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.7,
-      "attendance_percentage": 100.0,
-      "assignments_submitted": 1,
-      "class_participation": 8.2,
-      "total_score": 69.8
-    },
-    "prediction": {
-      "prediction": "3",
-      "probability": 0.97,
-      "confidence": 0.97,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (69.8).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.698,
-          "value": 69.8,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.11699999999999999,
-          "value": 11.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:35.465922"
-    },
-    "timestamp": "2025-11-20T09:07:35.465922"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 18.8,
-      "attendance_percentage": 67.6,
-      "assignments_submitted": 7,
-      "class_participation": 6.0,
-      "total_score": 80.3
-    },
-    "prediction": {
-      "prediction": "1",
-      "probability": 0.87,
-      "confidence": 0.87,
-      "explanation": "Predicted performance: 1. The most influential factor is total_score (80.3), which has a positive impact. Also important: attendance_percentage (67.6).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.8029999999999999,
-          "value": 80.3,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.6759999999999999,
-          "value": 67.6,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.188,
-          "value": 18.8,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:35.749051"
-    },
-    "timestamp": "2025-11-20T09:07:35.749051"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.8,
-      "attendance_percentage": 82.3,
-      "assignments_submitted": 5,
-      "class_participation": 4.6,
-      "total_score": 0.0
-    },
-    "prediction": {
-      "prediction": "4",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 4. The most influential factor is attendance_percentage (82.3), which has a positive impact. Also important: weekly_self_study_hours (11.8).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.823,
-          "value": 82.3,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.11800000000000001,
-          "value": 11.8,
-          "impact": "negative"
-        },
-        {
-          "feature": "assignments_submitted",
-          "importance": 0.05,
-          "value": 5.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:35.990003"
-    },
-    "timestamp": "2025-11-20T09:07:35.990003"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.7,
-      "attendance_percentage": 75.9,
-      "assignments_submitted": 8,
-      "class_participation": 7.6,
-      "total_score": 72.5
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (75.9), which has a positive impact. Also important: total_score (72.5).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.759,
-          "value": 75.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.725,
-          "value": 72.5,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.11699999999999999,
-          "value": 11.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:36.248104"
-    },
-    "timestamp": "2025-11-20T09:07:36.248104"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 16.7,
-      "attendance_percentage": 77.9,
-      "assignments_submitted": 9,
-      "class_participation": 2.5,
-      "total_score": 95.2
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 0.67,
-      "confidence": 0.67,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (95.2), which has a positive impact. Also important: attendance_percentage (77.9).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.9520000000000001,
-          "value": 95.2,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.779,
-          "value": 77.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.16699999999999998,
-          "value": 16.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:36.491095"
-    },
-    "timestamp": "2025-11-20T09:07:36.491095"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 1.6,
-      "attendance_percentage": 92.1,
-      "assignments_submitted": 6,
-      "class_participation": 5.7,
-      "total_score": 60.9
-    },
-    "prediction": {
-      "prediction": "3",
-      "probability": 0.97,
-      "confidence": 0.97,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (92.1), which has a positive impact. Also important: total_score (60.9).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.9209999999999999,
-          "value": 92.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.609,
-          "value": 60.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "assignments_submitted",
-          "importance": 0.06,
-          "value": 6.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:36.779459"
-    },
-    "timestamp": "2025-11-20T09:07:36.779459"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 2.9,
-      "attendance_percentage": 90.7,
-      "assignments_submitted": 1,
-      "class_participation": 5.4,
-      "total_score": 52.1
-    },
-    "prediction": {
-      "prediction": "4",
-      "probability": 0.99,
-      "confidence": 0.99,
-      "explanation": "Predicted performance: 4. The most influential factor is attendance_percentage (90.7), which has a positive impact. Also important: total_score (52.1).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.907,
-          "value": 90.7,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.521,
-          "value": 52.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.054000000000000006,
-          "value": 5.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:37.035015"
-    },
-    "timestamp": "2025-11-20T09:07:37.035015"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.1,
-      "attendance_percentage": 87.4,
-      "assignments_submitted": 5,
-      "class_participation": 3.9,
-      "total_score": 73.5
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 0.97,
-      "confidence": 0.97,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (87.4), which has a positive impact. Also important: total_score (73.5).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8740000000000001,
-          "value": 87.4,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.735,
-          "value": 73.5,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.111,
-          "value": 11.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:37.285400"
-    },
-    "timestamp": "2025-11-20T09:07:37.285400"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 7.9,
-      "attendance_percentage": 85.9,
-      "assignments_submitted": 2,
-      "class_participation": 7.7,
-      "total_score": 63.0
-    },
-    "prediction": {
-      "prediction": "3",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (85.9), which has a positive impact. Also important: total_score (63.0).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8590000000000001,
-          "value": 85.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.63,
-          "value": 63.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.079,
-          "value": 7.9,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:37.533527"
-    },
-    "timestamp": "2025-11-20T09:07:37.533527"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 17.2,
-      "attendance_percentage": 74.0,
-      "assignments_submitted": 3,
-      "class_participation": 8.1,
-      "total_score": 0.0
-    },
-    "prediction": {
-      "prediction": "4",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 4. The most influential factor is attendance_percentage (74.0), which has a positive impact. Also important: weekly_self_study_hours (17.2).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.74,
-          "value": 74.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.172,
-          "value": 17.2,
-          "impact": "negative"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.081,
-          "value": 8.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:37.777451"
-    },
-    "timestamp": "2025-11-20T09:07:37.777451"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 8.6,
-      "attendance_percentage": 100.0,
-      "assignments_submitted": 6,
-      "class_participation": 9.0,
-      "total_score": 75.4
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 0.99,
-      "confidence": 0.99,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (75.4).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.754,
-          "value": 75.4,
-          "impact": "positive"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.09,
-          "value": 9.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:38.025444"
-    },
-    "timestamp": "2025-11-20T09:07:38.025444"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 5.1,
-      "attendance_percentage": 91.4,
-      "assignments_submitted": 4,
-      "class_participation": 4.5,
-      "total_score": 57.9
-    },
-    "prediction": {
-      "prediction": "4",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 4. The most influential factor is attendance_percentage (91.4), which has a positive impact. Also important: total_score (57.9).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.914,
-          "value": 91.4,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.579,
-          "value": 57.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.051,
-          "value": 5.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:07:38.278994"
-    },
-    "timestamp": "2025-11-20T09:07:38.278994"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 18.5,
-      "attendance_percentage": 95.6,
-      "assignments_submitted": 2,
-      "class_participation": 3.8,
-      "total_score": 97.9
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (97.9), which has a positive impact. Also important: attendance_percentage (95.6).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.9790000000000001,
-          "value": 97.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.956,
-          "value": 95.6,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.185,
-          "value": 18.5,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:12.602385"
-    },
-    "timestamp": "2025-11-20T09:36:12.602385"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 0.0,
-      "attendance_percentage": 80.0,
-      "assignments_submitted": 0,
-      "class_participation": 1.0,
-      "total_score": 83.9
-    },
-    "prediction": {
-      "prediction": "1",
-      "probability": 0.97,
-      "confidence": 0.97,
-      "explanation": "Predicted performance: 1. The most influential factor is total_score (83.9), which has a positive impact. Also important: attendance_percentage (80.0).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.8390000000000001,
-          "value": 83.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8,
-          "value": 80.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "assignments_submitted",
-          "importance": 0.01,
-          "value": 1.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:12.757987"
-    },
-    "timestamp": "2025-11-20T09:36:12.757987"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 19.5,
-      "attendance_percentage": 86.3,
-      "assignments_submitted": 8,
-      "class_participation": 5.3,
-      "total_score": 100.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (86.3).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.863,
-          "value": 86.3,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.195,
-          "value": 19.5,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:12.910925"
-    },
-    "timestamp": "2025-11-20T09:36:12.910925"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 25.7,
-      "attendance_percentage": 70.2,
-      "assignments_submitted": 7,
-      "class_participation": 7.0,
-      "total_score": 100.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (70.2).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.7020000000000001,
-          "value": 70.2,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.257,
-          "value": 25.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:13.068191"
-    },
-    "timestamp": "2025-11-20T09:36:13.068191"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 13.4,
-      "attendance_percentage": 81.9,
-      "assignments_submitted": 5,
-      "class_participation": 6.9,
-      "total_score": 92.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (92.0), which has a positive impact. Also important: attendance_percentage (81.9).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.92,
-          "value": 92.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8190000000000001,
-          "value": 81.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.134,
-          "value": 13.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:13.209429"
-    },
-    "timestamp": "2025-11-20T09:36:13.209429"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 13.4,
-      "attendance_percentage": 65.1,
-      "assignments_submitted": 6,
-      "class_participation": 5.0,
-      "total_score": 97.5
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (97.5), which has a positive impact. Also important: attendance_percentage (65.1).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.975,
-          "value": 97.5,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.6509999999999999,
-          "value": 65.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.134,
-          "value": 13.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:13.420873"
-    },
-    "timestamp": "2025-11-20T09:36:13.420873"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 26.1,
-      "attendance_percentage": 81.8,
-      "assignments_submitted": 3,
-      "class_participation": 5.9,
-      "total_score": 100.0
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (81.8).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.818,
-          "value": 81.8,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.261,
-          "value": 26.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:13.564579"
-    },
-    "timestamp": "2025-11-20T09:36:13.564579"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 20.4,
-      "attendance_percentage": 100.0,
-      "assignments_submitted": 4,
-      "class_participation": 4.0,
-      "total_score": 96.1
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (96.1).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.961,
-          "value": 96.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.204,
-          "value": 20.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:13.702792"
-    },
-    "timestamp": "2025-11-20T09:36:13.702792"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.7,
-      "attendance_percentage": 100.0,
-      "assignments_submitted": 1,
-      "class_participation": 8.2,
-      "total_score": 69.8
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 0.98,
-      "confidence": 0.98,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (69.8).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 1.0,
-          "value": 100.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.698,
-          "value": 69.8,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.11699999999999999,
-          "value": 11.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:13.845405"
-    },
-    "timestamp": "2025-11-20T09:36:13.845405"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 18.8,
-      "attendance_percentage": 67.6,
-      "assignments_submitted": 7,
-      "class_participation": 6.0,
-      "total_score": 80.3
-    },
-    "prediction": {
-      "prediction": "1",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 1. The most influential factor is total_score (80.3), which has a positive impact. Also important: attendance_percentage (67.6).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.8029999999999999,
-          "value": 80.3,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.6759999999999999,
-          "value": 67.6,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.188,
-          "value": 18.8,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:13.971685"
-    },
-    "timestamp": "2025-11-20T09:36:13.971685"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.8,
-      "attendance_percentage": 82.3,
-      "assignments_submitted": 5,
-      "class_participation": 4.6,
-      "total_score": 0.0
-    },
-    "prediction": {
-      "prediction": "3",
-      "probability": 0.98,
-      "confidence": 0.98,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (82.3), which has a positive impact. Also important: weekly_self_study_hours (11.8).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.823,
-          "value": 82.3,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.11800000000000001,
-          "value": 11.8,
-          "impact": "negative"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.05,
-          "value": 5.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:14.099330"
-    },
-    "timestamp": "2025-11-20T09:36:14.099330"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.7,
-      "attendance_percentage": 75.9,
-      "assignments_submitted": 8,
-      "class_participation": 7.6,
-      "total_score": 72.5
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 0.96,
-      "confidence": 0.96,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (75.9), which has a positive impact. Also important: total_score (72.5).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.759,
-          "value": 75.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.725,
-          "value": 72.5,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.11699999999999999,
-          "value": 11.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:14.338596"
-    },
-    "timestamp": "2025-11-20T09:36:14.338596"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 16.7,
-      "attendance_percentage": 77.9,
-      "assignments_submitted": 9,
-      "class_participation": 2.5,
-      "total_score": 95.2
-    },
-    "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (95.2), which has a positive impact. Also important: attendance_percentage (77.9).",
-      "shap_summary": [
-        {
-          "feature": "total_score",
-          "importance": 0.9520000000000001,
-          "value": 95.2,
-          "impact": "positive"
-        },
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.779,
-          "value": 77.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.16699999999999998,
-          "value": 16.7,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:14.472694"
-    },
-    "timestamp": "2025-11-20T09:36:14.472694"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 1.6,
-      "attendance_percentage": 92.1,
-      "assignments_submitted": 6,
-      "class_participation": 5.7,
-      "total_score": 60.9
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (92.1), which has a positive impact. Also important: total_score (60.9).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.9209999999999999,
-          "value": 92.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.609,
-          "value": 60.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "class_participation",
-          "importance": 0.06,
-          "value": 6.0,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:14.612500"
-    },
-    "timestamp": "2025-11-20T09:36:14.612500"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 2.9,
-      "attendance_percentage": 90.7,
-      "assignments_submitted": 1,
-      "class_participation": 5.4,
-      "total_score": 52.1
-    },
-    "prediction": {
-      "prediction": "3",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (90.7), which has a positive impact. Also important: total_score (52.1).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.907,
-          "value": 90.7,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.521,
-          "value": 52.1,
-          "impact": "positive"
-        },
-        {
-          "feature": "assignments_submitted",
-          "importance": 0.054000000000000006,
-          "value": 5.4,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:14.742381"
-    },
-    "timestamp": "2025-11-20T09:36:14.742381"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 11.1,
-      "attendance_percentage": 87.4,
-      "assignments_submitted": 5,
-      "class_participation": 3.9,
-      "total_score": 73.5
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (87.4), which has a positive impact. Also important: total_score (73.5).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8740000000000001,
-          "value": 87.4,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.735,
-          "value": 73.5,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.111,
-          "value": 11.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:14.851319"
-    },
-    "timestamp": "2025-11-20T09:36:14.851319"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 7.9,
-      "attendance_percentage": 85.9,
-      "assignments_submitted": 2,
-      "class_participation": 7.7,
-      "total_score": 63.0
-    },
-    "prediction": {
-      "prediction": "2",
-      "probability": 0.99,
-      "confidence": 0.99,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (85.9), which has a positive impact. Also important: total_score (63.0).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.8590000000000001,
-          "value": 85.9,
-          "impact": "positive"
-        },
-        {
-          "feature": "total_score",
-          "importance": 0.63,
-          "value": 63.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.079,
-          "value": 7.9,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:14.963549"
-    },
-    "timestamp": "2025-11-20T09:36:14.963549"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 17.2,
-      "attendance_percentage": 74.0,
-      "assignments_submitted": 3,
-      "class_participation": 8.1,
-      "total_score": 0.0
-    },
-    "prediction": {
-      "prediction": "3",
-      "probability": 0.89,
-      "confidence": 0.89,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (74.0), which has a positive impact. Also important: weekly_self_study_hours (17.2).",
-      "shap_summary": [
-        {
-          "feature": "attendance_percentage",
-          "importance": 0.74,
-          "value": 74.0,
-          "impact": "positive"
-        },
-        {
-          "feature": "weekly_self_study_hours",
-          "importance": 0.172,
-          "value": 17.2,
-          "impact": "negative"
-        },
-        {
-          "feature": "assignments_submitted",
-          "importance": 0.081,
-          "value": 8.1,
-          "impact": "negative"
-        }
-      ],
-      "timestamp": "2025-11-20T09:36:15.094413"
-    },
-    "timestamp": "2025-11-20T09:36:15.094413"
-  },
-  {
-    "features": {
-      "weekly_self_study_hours": 8.6,
-      "attendance_percentage": 100.0,
-      "assignments_submitted": 6,
-      "class_participation": 9.0,
-      "total_score": 75.4
-    },
-    "prediction": {
-      "prediction": "1",
-      "probability": 0.99,
-      "confidence": 0.99,
-      "explanation": "Predicted performance: 1. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (75.4).",
+      "prediction": "B",
+      "probability": 0.9674629365501868,
+      "confidence": 0.9674183151565865,
+      "explanation": "Predicted performance: B. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (75.4).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -2918,9 +32,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:15.317029"
+      "timestamp": "2025-11-20T11:15:13.964714"
     },
-    "timestamp": "2025-11-20T09:36:15.317029"
+    "timestamp": "2025-11-20T11:15:13.964714"
   },
   {
     "features": {
@@ -2931,10 +45,10 @@
       "total_score": 57.9
     },
     "prediction": {
-      "prediction": "3",
+      "prediction": "D",
       "probability": 1.0,
       "confidence": 1.0,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (91.4), which has a positive impact. Also important: total_score (57.9).",
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (91.4), which has a positive impact. Also important: total_score (57.9).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -2955,9 +69,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:15.445924"
+      "timestamp": "2025-11-20T11:15:14.054948"
     },
-    "timestamp": "2025-11-20T09:36:15.445924"
+    "timestamp": "2025-11-20T11:15:14.054948"
   },
   {
     "features": {
@@ -2968,10 +82,10 @@
       "total_score": 97.9
     },
     "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (97.9), which has a positive impact. Also important: attendance_percentage (95.6).",
+      "prediction": "A",
+      "probability": 0.9291485962282547,
+      "confidence": 0.9282048071942703,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (97.9), which has a positive impact. Also important: attendance_percentage (95.6).",
       "shap_summary": [
         {
           "feature": "total_score",
@@ -2992,9 +106,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:34.454462"
+      "timestamp": "2025-11-20T12:49:19.432181"
     },
-    "timestamp": "2025-11-20T09:36:34.454462"
+    "timestamp": "2025-11-20T12:49:19.432181"
   },
   {
     "features": {
@@ -3005,10 +119,10 @@
       "total_score": 83.9
     },
     "prediction": {
-      "prediction": "1",
-      "probability": 0.97,
-      "confidence": 0.97,
-      "explanation": "Predicted performance: 1. The most influential factor is total_score (83.9), which has a positive impact. Also important: attendance_percentage (80.0).",
+      "prediction": "B",
+      "probability": 0.9634873354175322,
+      "confidence": 0.9634873354175322,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (83.9), which has a positive impact. Also important: attendance_percentage (80.0).",
       "shap_summary": [
         {
           "feature": "total_score",
@@ -3029,9 +143,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:34.584883"
+      "timestamp": "2025-11-20T12:49:19.518429"
     },
-    "timestamp": "2025-11-20T09:36:34.584883"
+    "timestamp": "2025-11-20T12:49:19.518429"
   },
   {
     "features": {
@@ -3042,10 +156,10 @@
       "total_score": 100.0
     },
     "prediction": {
-      "prediction": "0",
+      "prediction": "A",
       "probability": 1.0,
       "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (86.3).",
+      "explanation": "Predicted performance: A. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (86.3).",
       "shap_summary": [
         {
           "feature": "total_score",
@@ -3066,9 +180,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:34.710527"
+      "timestamp": "2025-11-20T12:49:19.631524"
     },
-    "timestamp": "2025-11-20T09:36:34.710527"
+    "timestamp": "2025-11-20T12:49:19.631524"
   },
   {
     "features": {
@@ -3079,10 +193,10 @@
       "total_score": 100.0
     },
     "prediction": {
-      "prediction": "0",
+      "prediction": "A",
       "probability": 1.0,
       "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (70.2).",
+      "explanation": "Predicted performance: A. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (70.2).",
       "shap_summary": [
         {
           "feature": "total_score",
@@ -3103,9 +217,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:34.842875"
+      "timestamp": "2025-11-20T12:49:19.746617"
     },
-    "timestamp": "2025-11-20T09:36:34.842875"
+    "timestamp": "2025-11-20T12:49:19.746617"
   },
   {
     "features": {
@@ -3116,10 +230,10 @@
       "total_score": 92.0
     },
     "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (92.0), which has a positive impact. Also important: attendance_percentage (81.9).",
+      "prediction": "A",
+      "probability": 0.9841051545985131,
+      "confidence": 0.9841051545985131,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (92.0), which has a positive impact. Also important: attendance_percentage (81.9).",
       "shap_summary": [
         {
           "feature": "total_score",
@@ -3140,9 +254,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:34.992904"
+      "timestamp": "2025-11-20T12:49:19.879047"
     },
-    "timestamp": "2025-11-20T09:36:34.992904"
+    "timestamp": "2025-11-20T12:49:19.879047"
   },
   {
     "features": {
@@ -3153,10 +267,10 @@
       "total_score": 97.5
     },
     "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (97.5), which has a positive impact. Also important: attendance_percentage (65.1).",
+      "prediction": "A",
+      "probability": 0.9356322908536359,
+      "confidence": 0.9356322908536359,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (97.5), which has a positive impact. Also important: attendance_percentage (65.1).",
       "shap_summary": [
         {
           "feature": "total_score",
@@ -3177,9 +291,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:35.133754"
+      "timestamp": "2025-11-20T12:49:19.989653"
     },
-    "timestamp": "2025-11-20T09:36:35.133754"
+    "timestamp": "2025-11-20T12:49:19.989653"
   },
   {
     "features": {
@@ -3190,10 +304,10 @@
       "total_score": 100.0
     },
     "prediction": {
-      "prediction": "0",
+      "prediction": "A",
       "probability": 1.0,
       "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (81.8).",
+      "explanation": "Predicted performance: A. The most influential factor is total_score (100.0), which has a positive impact. Also important: attendance_percentage (81.8).",
       "shap_summary": [
         {
           "feature": "total_score",
@@ -3214,9 +328,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:35.314653"
+      "timestamp": "2025-11-20T12:49:20.089447"
     },
-    "timestamp": "2025-11-20T09:36:35.314653"
+    "timestamp": "2025-11-20T12:49:20.089447"
   },
   {
     "features": {
@@ -3227,10 +341,10 @@
       "total_score": 96.1
     },
     "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (96.1).",
+      "prediction": "A",
+      "probability": 0.9594521572083281,
+      "confidence": 0.9592731880308639,
+      "explanation": "Predicted performance: A. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (96.1).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -3251,9 +365,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:35.453725"
+      "timestamp": "2025-11-20T12:49:20.190895"
     },
-    "timestamp": "2025-11-20T09:36:35.453725"
+    "timestamp": "2025-11-20T12:49:20.190895"
   },
   {
     "features": {
@@ -3264,10 +378,10 @@
       "total_score": 69.8
     },
     "prediction": {
-      "prediction": "2",
-      "probability": 0.98,
-      "confidence": 0.98,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (69.8).",
+      "prediction": "C",
+      "probability": 0.9386929042143121,
+      "confidence": 0.9386929042143121,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (69.8).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -3288,9 +402,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:35.597863"
+      "timestamp": "2025-11-20T12:49:20.290678"
     },
-    "timestamp": "2025-11-20T09:36:35.597863"
+    "timestamp": "2025-11-20T12:49:20.290678"
   },
   {
     "features": {
@@ -3301,10 +415,10 @@
       "total_score": 80.3
     },
     "prediction": {
-      "prediction": "1",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 1. The most influential factor is total_score (80.3), which has a positive impact. Also important: attendance_percentage (67.6).",
+      "prediction": "B",
+      "probability": 0.988337610429782,
+      "confidence": 0.9882579640072735,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (80.3), which has a positive impact. Also important: attendance_percentage (67.6).",
       "shap_summary": [
         {
           "feature": "total_score",
@@ -3325,9 +439,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:35.723522"
+      "timestamp": "2025-11-20T12:49:20.386495"
     },
-    "timestamp": "2025-11-20T09:36:35.723522"
+    "timestamp": "2025-11-20T12:49:20.386495"
   },
   {
     "features": {
@@ -3338,10 +452,10 @@
       "total_score": 0.0
     },
     "prediction": {
-      "prediction": "3",
-      "probability": 0.98,
-      "confidence": 0.98,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (82.3), which has a positive impact. Also important: weekly_self_study_hours (11.8).",
+      "prediction": "D",
+      "probability": 0.8469322747825533,
+      "confidence": 0.8469322747825533,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (82.3), which has a positive impact. Also important: weekly_self_study_hours (11.8).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -3362,9 +476,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:35.852750"
+      "timestamp": "2025-11-20T12:49:20.766369"
     },
-    "timestamp": "2025-11-20T09:36:35.852750"
+    "timestamp": "2025-11-20T12:49:20.766369"
   },
   {
     "features": {
@@ -3375,10 +489,10 @@
       "total_score": 72.5
     },
     "prediction": {
-      "prediction": "2",
-      "probability": 0.96,
-      "confidence": 0.96,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (75.9), which has a positive impact. Also important: total_score (72.5).",
+      "prediction": "C",
+      "probability": 0.9563723598348075,
+      "confidence": 0.9499968847330894,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (75.9), which has a positive impact. Also important: total_score (72.5).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -3399,9 +513,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:35.978673"
+      "timestamp": "2025-11-20T12:49:20.877194"
     },
-    "timestamp": "2025-11-20T09:36:35.978673"
+    "timestamp": "2025-11-20T12:49:20.877194"
   },
   {
     "features": {
@@ -3412,10 +526,10 @@
       "total_score": 95.2
     },
     "prediction": {
-      "prediction": "0",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 0. The most influential factor is total_score (95.2), which has a positive impact. Also important: attendance_percentage (77.9).",
+      "prediction": "A",
+      "probability": 0.9876085916956534,
+      "confidence": 0.987493082329083,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (95.2), which has a positive impact. Also important: attendance_percentage (77.9).",
       "shap_summary": [
         {
           "feature": "total_score",
@@ -3436,9 +550,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:36.109181"
+      "timestamp": "2025-11-20T12:49:20.983224"
     },
-    "timestamp": "2025-11-20T09:36:36.109181"
+    "timestamp": "2025-11-20T12:49:20.983224"
   },
   {
     "features": {
@@ -3449,10 +563,10 @@
       "total_score": 60.9
     },
     "prediction": {
-      "prediction": "2",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (92.1), which has a positive impact. Also important: total_score (60.9).",
+      "prediction": "C",
+      "probability": 0.9474369389901759,
+      "confidence": 0.9445062254548138,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (92.1), which has a positive impact. Also important: total_score (60.9).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -3473,9 +587,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:36.232493"
+      "timestamp": "2025-11-20T12:49:21.077353"
     },
-    "timestamp": "2025-11-20T09:36:36.232493"
+    "timestamp": "2025-11-20T12:49:21.077353"
   },
   {
     "features": {
@@ -3486,10 +600,10 @@
       "total_score": 52.1
     },
     "prediction": {
-      "prediction": "3",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (90.7), which has a positive impact. Also important: total_score (52.1).",
+      "prediction": "D",
+      "probability": 0.9531854748785987,
+      "confidence": 0.953083983504951,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (90.7), which has a positive impact. Also important: total_score (52.1).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -3510,9 +624,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:36.354785"
+      "timestamp": "2025-11-20T12:49:21.164594"
     },
-    "timestamp": "2025-11-20T09:36:36.354785"
+    "timestamp": "2025-11-20T12:49:21.164594"
   },
   {
     "features": {
@@ -3523,10 +637,10 @@
       "total_score": 73.5
     },
     "prediction": {
-      "prediction": "2",
-      "probability": 1.0,
-      "confidence": 1.0,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (87.4), which has a positive impact. Also important: total_score (73.5).",
+      "prediction": "C",
+      "probability": 0.9566169270869257,
+      "confidence": 0.9524023486860095,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (87.4), which has a positive impact. Also important: total_score (73.5).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -3547,9 +661,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:36.480594"
+      "timestamp": "2025-11-20T12:49:21.263585"
     },
-    "timestamp": "2025-11-20T09:36:36.480594"
+    "timestamp": "2025-11-20T12:49:21.263585"
   },
   {
     "features": {
@@ -3560,10 +674,10 @@
       "total_score": 63.0
     },
     "prediction": {
-      "prediction": "2",
-      "probability": 0.99,
-      "confidence": 0.99,
-      "explanation": "Predicted performance: 2. The most influential factor is attendance_percentage (85.9), which has a positive impact. Also important: total_score (63.0).",
+      "prediction": "C",
+      "probability": 0.9341450029439469,
+      "confidence": 0.9255659985379405,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (85.9), which has a positive impact. Also important: total_score (63.0).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -3584,9 +698,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:36.610729"
+      "timestamp": "2025-11-20T12:49:21.364502"
     },
-    "timestamp": "2025-11-20T09:36:36.610729"
+    "timestamp": "2025-11-20T12:49:21.364502"
   },
   {
     "features": {
@@ -3597,10 +711,10 @@
       "total_score": 0.0
     },
     "prediction": {
-      "prediction": "3",
-      "probability": 0.89,
-      "confidence": 0.89,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (74.0), which has a positive impact. Also important: weekly_self_study_hours (17.2).",
+      "prediction": "D",
+      "probability": 0.9002357946462091,
+      "confidence": 0.9002357946462091,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (74.0), which has a positive impact. Also important: weekly_self_study_hours (17.2).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -3621,9 +735,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:36.738984"
+      "timestamp": "2025-11-20T12:49:21.456246"
     },
-    "timestamp": "2025-11-20T09:36:36.738984"
+    "timestamp": "2025-11-20T12:49:21.456246"
   },
   {
     "features": {
@@ -3634,10 +748,10 @@
       "total_score": 75.4
     },
     "prediction": {
-      "prediction": "1",
-      "probability": 0.99,
-      "confidence": 0.99,
-      "explanation": "Predicted performance: 1. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (75.4).",
+      "prediction": "B",
+      "probability": 0.9674629365501868,
+      "confidence": 0.9674183151565865,
+      "explanation": "Predicted performance: B. The most influential factor is attendance_percentage (100.0), which has a positive impact. Also important: total_score (75.4).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -3658,9 +772,9 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:36.855527"
+      "timestamp": "2025-11-20T12:49:21.559553"
     },
-    "timestamp": "2025-11-20T09:36:36.855527"
+    "timestamp": "2025-11-20T12:49:21.559553"
   },
   {
     "features": {
@@ -3671,10 +785,10 @@
       "total_score": 57.9
     },
     "prediction": {
-      "prediction": "3",
+      "prediction": "D",
       "probability": 1.0,
       "confidence": 1.0,
-      "explanation": "Predicted performance: 3. The most influential factor is attendance_percentage (91.4), which has a positive impact. Also important: total_score (57.9).",
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (91.4), which has a positive impact. Also important: total_score (57.9).",
       "shap_summary": [
         {
           "feature": "attendance_percentage",
@@ -3695,8 +809,2894 @@
           "impact": "negative"
         }
       ],
-      "timestamp": "2025-11-20T09:36:36.986165"
+      "timestamp": "2025-11-20T12:49:21.655204"
     },
-    "timestamp": "2025-11-20T09:36:36.986165"
+    "timestamp": "2025-11-20T12:49:21.655204"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 1.0,
+      "attendance_percentage": 45.0,
+      "assignments_submitted": 0,
+      "class_participation": 4.2,
+      "total_score": 50.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.9994133581173693,
+      "confidence": 0.9994133581173693,
+      "explanation": "Predicted performance: D. The most influential factor is total_score (50.0), which has a negative impact. Also important: attendance_percentage (45.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.5,
+          "value": 50.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.45,
+          "value": 45.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "assignments_submitted",
+          "importance": 0.042,
+          "value": 4.2,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T12:49:21.750653"
+    },
+    "timestamp": "2025-11-20T12:49:21.750653"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 35.0,
+      "attendance_percentage": 85.0,
+      "assignments_submitted": 19,
+      "class_participation": 10.0,
+      "total_score": 90.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9997747042891024,
+      "confidence": 0.9997747042891024,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (90.0), which has a positive impact. Also important: attendance_percentage (85.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.9,
+          "value": 90.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.85,
+          "value": 85.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.35,
+          "value": 35.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:24.963820"
+    },
+    "timestamp": "2025-11-20T13:39:24.963820"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 20.0,
+      "attendance_percentage": 75.0,
+      "assignments_submitted": 15,
+      "class_participation": 1.0,
+      "total_score": 95.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9776697033947126,
+      "confidence": 0.9776697033947126,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (95.0), which has a positive impact. Also important: attendance_percentage (75.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.95,
+          "value": 95.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.2,
+          "value": 20.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:25.087014"
+    },
+    "timestamp": "2025-11-20T13:39:25.087014"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 15.0,
+      "attendance_percentage": 75.0,
+      "assignments_submitted": 12,
+      "class_participation": 3.0,
+      "total_score": 60.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9393849638794876,
+      "confidence": 0.9304299166500212,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (75.0), which has a positive impact. Also important: total_score (60.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.15,
+          "value": 15.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:25.206890"
+    },
+    "timestamp": "2025-11-20T13:39:25.206890"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 0.0,
+      "attendance_percentage": 60.0,
+      "assignments_submitted": 13,
+      "class_participation": 6.0,
+      "total_score": 45.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.9234474523869255,
+      "confidence": 0.9207825514694239,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (60.0), which has a positive impact. Also important: total_score (45.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.45,
+          "value": 45.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.13,
+          "value": 13.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:25.328528"
+    },
+    "timestamp": "2025-11-20T13:39:25.328528"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 20.0,
+      "attendance_percentage": 78.0,
+      "assignments_submitted": 16,
+      "class_participation": 9.0,
+      "total_score": 60.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.8861140456279467,
+      "confidence": 0.8775578768304381,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (78.0), which has a positive impact. Also important: total_score (60.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.78,
+          "value": 78.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.2,
+          "value": 20.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:25.453202"
+    },
+    "timestamp": "2025-11-20T13:39:25.453202"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 30.0,
+      "attendance_percentage": 79.0,
+      "assignments_submitted": 20,
+      "class_participation": 8.0,
+      "total_score": 95.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9997747042891024,
+      "confidence": 0.9997747042891024,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (95.0), which has a positive impact. Also important: attendance_percentage (79.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.95,
+          "value": 95.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.79,
+          "value": 79.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.3,
+          "value": 30.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:25.600496"
+    },
+    "timestamp": "2025-11-20T13:39:25.600496"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 2.0,
+      "attendance_percentage": 45.0,
+      "assignments_submitted": 15,
+      "class_participation": 7.0,
+      "total_score": 90.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9500187491165584,
+      "confidence": 0.9471357745576044,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (90.0), which has a positive impact. Also important: attendance_percentage (45.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.9,
+          "value": 90.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.45,
+          "value": 45.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.15,
+          "value": 15.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:25.699291"
+    },
+    "timestamp": "2025-11-20T13:39:25.699291"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 5.0,
+      "attendance_percentage": 50.0,
+      "assignments_submitted": 13,
+      "class_participation": 4.0,
+      "total_score": 75.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.971592078001067,
+      "confidence": 0.971592078001067,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (75.0), which has a positive impact. Also important: attendance_percentage (50.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.5,
+          "value": 50.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.13,
+          "value": 13.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:25.806995"
+    },
+    "timestamp": "2025-11-20T13:39:25.806995"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 13.0,
+      "attendance_percentage": 60.0,
+      "assignments_submitted": 16,
+      "class_participation": 5.0,
+      "total_score": 50.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.885702157014448,
+      "confidence": 0.885702157014448,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (60.0), which has a positive impact. Also important: total_score (50.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.5,
+          "value": 50.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.16,
+          "value": 16.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:25.912431"
+    },
+    "timestamp": "2025-11-20T13:39:25.912431"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 20.0,
+      "attendance_percentage": 65.0,
+      "assignments_submitted": 18,
+      "class_participation": 6.0,
+      "total_score": 60.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.8325658392864816,
+      "confidence": 0.8325658392864816,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (65.0), which has a positive impact. Also important: total_score (60.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.65,
+          "value": 65.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.2,
+          "value": 20.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:26.015290"
+    },
+    "timestamp": "2025-11-20T13:39:26.015290"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 5.0,
+      "attendance_percentage": 40.0,
+      "assignments_submitted": 15,
+      "class_participation": 0.0,
+      "total_score": 35.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 1.0,
+      "confidence": 1.0,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (40.0), which has a negative impact. Also important: total_score (35.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.4,
+          "value": 40.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.35,
+          "value": 35.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.15,
+          "value": 15.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:26.115178"
+    },
+    "timestamp": "2025-11-20T13:39:26.115178"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 0.0,
+      "attendance_percentage": 50.0,
+      "assignments_submitted": 13,
+      "class_participation": 2.0,
+      "total_score": 80.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9623982246831585,
+      "confidence": 0.9551703530775961,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (80.0), which has a positive impact. Also important: attendance_percentage (50.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.8,
+          "value": 80.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.5,
+          "value": 50.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.13,
+          "value": 13.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:26.222441"
+    },
+    "timestamp": "2025-11-20T13:39:26.222441"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 8.0,
+      "attendance_percentage": 63.0,
+      "assignments_submitted": 12,
+      "class_participation": 3.0,
+      "total_score": 96.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9249616426194741,
+      "confidence": 0.9249616426194741,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (96.0), which has a positive impact. Also important: attendance_percentage (63.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.96,
+          "value": 96.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.63,
+          "value": 63.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.12,
+          "value": 12.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:26.307295"
+    },
+    "timestamp": "2025-11-20T13:39:26.307295"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 19.0,
+      "attendance_percentage": 75.0,
+      "assignments_submitted": 15,
+      "class_participation": 6.0,
+      "total_score": 56.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.8137950327023937,
+      "confidence": 0.8137950327023937,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (75.0), which has a positive impact. Also important: total_score (56.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.56,
+          "value": 56.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.19,
+          "value": 19.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:26.403292"
+    },
+    "timestamp": "2025-11-20T13:39:26.403292"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 25.0,
+      "attendance_percentage": 80.0,
+      "assignments_submitted": 18,
+      "class_participation": 9.0,
+      "total_score": 85.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9717300653445881,
+      "confidence": 0.9717300653445881,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (85.0), which has a positive impact. Also important: attendance_percentage (80.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.85,
+          "value": 85.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.8,
+          "value": 80.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.25,
+          "value": 25.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:26.500677"
+    },
+    "timestamp": "2025-11-20T13:39:26.500677"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 35.0,
+      "attendance_percentage": 85.0,
+      "assignments_submitted": 19,
+      "class_participation": 8.0,
+      "total_score": 95.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9997747042891024,
+      "confidence": 0.9997747042891024,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (95.0), which has a positive impact. Also important: attendance_percentage (85.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.95,
+          "value": 95.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.85,
+          "value": 85.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.35,
+          "value": 35.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:26.602006"
+    },
+    "timestamp": "2025-11-20T13:39:26.602006"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 33.0,
+      "attendance_percentage": 66.0,
+      "assignments_submitted": 6,
+      "class_participation": 7.0,
+      "total_score": 56.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.827041937268275,
+      "confidence": 0.827041937268275,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (66.0), which has a positive impact. Also important: total_score (56.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.66,
+          "value": 66.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.56,
+          "value": 56.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.33,
+          "value": 33.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:26.701004"
+    },
+    "timestamp": "2025-11-20T13:39:26.701004"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 4.0,
+      "attendance_percentage": 42.0,
+      "assignments_submitted": 3,
+      "class_participation": 4.0,
+      "total_score": 45.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.9986793850869311,
+      "confidence": 0.9986793850869311,
+      "explanation": "Predicted performance: D. The most influential factor is total_score (45.0), which has a negative impact. Also important: attendance_percentage (42.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.45,
+          "value": 45.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.42,
+          "value": 42.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.04,
+          "value": 4.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:26.804786"
+    },
+    "timestamp": "2025-11-20T13:39:26.804786"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 28.0,
+      "attendance_percentage": 55.0,
+      "assignments_submitted": 2,
+      "class_participation": 5.0,
+      "total_score": 75.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9647049874868927,
+      "confidence": 0.9612575443562756,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (75.0), which has a positive impact. Also important: attendance_percentage (55.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.55,
+          "value": 55.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.28,
+          "value": 28.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:26.908907"
+    },
+    "timestamp": "2025-11-20T13:39:26.908907"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 36.0,
+      "attendance_percentage": 90.0,
+      "assignments_submitted": 15,
+      "class_participation": 6.0,
+      "total_score": 65.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.89012151343667,
+      "confidence": 0.8844691363315996,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (90.0), which has a positive impact. Also important: total_score (65.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.9,
+          "value": 90.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.65,
+          "value": 65.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.36,
+          "value": 36.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:27.014643"
+    },
+    "timestamp": "2025-11-20T13:39:27.014643"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 21.0,
+      "attendance_percentage": 95.0,
+      "assignments_submitted": 4,
+      "class_participation": 3.0,
+      "total_score": 90.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9499615035643741,
+      "confidence": 0.9493967970659872,
+      "explanation": "Predicted performance: A. The most influential factor is attendance_percentage (95.0), which has a positive impact. Also important: total_score (90.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.95,
+          "value": 95.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.9,
+          "value": 90.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.21,
+          "value": 21.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:27.118772"
+    },
+    "timestamp": "2025-11-20T13:39:27.118772"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 24.0,
+      "attendance_percentage": 75.0,
+      "assignments_submitted": 7,
+      "class_participation": 2.0,
+      "total_score": 90.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.981241455063838,
+      "confidence": 0.9811896112515311,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (90.0), which has a positive impact. Also important: attendance_percentage (75.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.9,
+          "value": 90.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.24,
+          "value": 24.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:27.224054"
+    },
+    "timestamp": "2025-11-20T13:39:27.224054"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 0.0,
+      "attendance_percentage": 65.0,
+      "assignments_submitted": 5,
+      "class_participation": 1.0,
+      "total_score": 65.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9880803465470013,
+      "confidence": 0.987848272260899,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (65.0), which has a positive impact. Also important: total_score (65.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.65,
+          "value": 65.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.65,
+          "value": 65.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.05,
+          "value": 5.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:27.319941"
+    },
+    "timestamp": "2025-11-20T13:39:27.319941"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 5.0,
+      "attendance_percentage": 65.0,
+      "assignments_submitted": 6,
+      "class_participation": 0.0,
+      "total_score": 62.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9718921480691387,
+      "confidence": 0.9715803958214543,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (65.0), which has a positive impact. Also important: total_score (62.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.65,
+          "value": 65.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.62,
+          "value": 62.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.06,
+          "value": 6.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:27.417051"
+    },
+    "timestamp": "2025-11-20T13:39:27.417051"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 7.0,
+      "attendance_percentage": 76.0,
+      "assignments_submitted": 9,
+      "class_participation": 3.0,
+      "total_score": 48.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.9687786308556997,
+      "confidence": 0.9687786308556997,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (76.0), which has a positive impact. Also important: total_score (48.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.76,
+          "value": 76.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.48,
+          "value": 48.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.09,
+          "value": 9.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:27.503793"
+    },
+    "timestamp": "2025-11-20T13:39:27.503793"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 6.0,
+      "attendance_percentage": 60.0,
+      "assignments_submitted": 8,
+      "class_participation": 6.0,
+      "total_score": 60.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9780191615160327,
+      "confidence": 0.9780191615160327,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (60.0), which has a positive impact. Also important: total_score (60.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.08,
+          "value": 8.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:27.602919"
+    },
+    "timestamp": "2025-11-20T13:39:27.602919"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 4.0,
+      "attendance_percentage": 60.0,
+      "assignments_submitted": 7,
+      "class_participation": 9.0,
+      "total_score": 75.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9718007213040799,
+      "confidence": 0.9700234337932578,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (75.0), which has a positive impact. Also important: attendance_percentage (60.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "assignments_submitted",
+          "importance": 0.09,
+          "value": 9.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:27.698230"
+    },
+    "timestamp": "2025-11-20T13:39:27.698230"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 2.0,
+      "attendance_percentage": 50.0,
+      "assignments_submitted": 5,
+      "class_participation": 8.0,
+      "total_score": 90.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9388248288503225,
+      "confidence": 0.9388248288503225,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (90.0), which has a positive impact. Also important: attendance_percentage (50.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.9,
+          "value": 90.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.5,
+          "value": 50.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "assignments_submitted",
+          "importance": 0.08,
+          "value": 8.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:27.802694"
+    },
+    "timestamp": "2025-11-20T13:39:27.802694"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 3.0,
+      "attendance_percentage": 45.0,
+      "assignments_submitted": 4,
+      "class_participation": 7.0,
+      "total_score": 96.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9068257964486394,
+      "confidence": 0.9068257964486394,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (96.0), which has a positive impact. Also important: attendance_percentage (45.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.96,
+          "value": 96.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.45,
+          "value": 45.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "assignments_submitted",
+          "importance": 0.07,
+          "value": 7.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:27.910750"
+    },
+    "timestamp": "2025-11-20T13:39:27.910750"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 6.0,
+      "attendance_percentage": 60.0,
+      "assignments_submitted": 16,
+      "class_participation": 1.0,
+      "total_score": 85.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9912828487989093,
+      "confidence": 0.9912828487989093,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (85.0), which has a positive impact. Also important: attendance_percentage (60.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.85,
+          "value": 85.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.16,
+          "value": 16.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:28.018994"
+    },
+    "timestamp": "2025-11-20T13:39:28.018994"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 12.0,
+      "attendance_percentage": 50.0,
+      "assignments_submitted": 19,
+      "class_participation": 2.0,
+      "total_score": 87.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9791514914205861,
+      "confidence": 0.9791514914205861,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (87.0), which has a positive impact. Also important: attendance_percentage (50.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.87,
+          "value": 87.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.5,
+          "value": 50.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.19,
+          "value": 19.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:28.100754"
+    },
+    "timestamp": "2025-11-20T13:39:28.100754"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 19.0,
+      "attendance_percentage": 70.0,
+      "assignments_submitted": 18,
+      "class_participation": 3.0,
+      "total_score": 55.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.9179374582543344,
+      "confidence": 0.9133893664577468,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (70.0), which has a positive impact. Also important: total_score (55.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.7,
+          "value": 70.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.55,
+          "value": 55.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.19,
+          "value": 19.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:28.208351"
+    },
+    "timestamp": "2025-11-20T13:39:28.208351"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 35.0,
+      "attendance_percentage": 95.0,
+      "assignments_submitted": 14,
+      "class_participation": 6.0,
+      "total_score": 98.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9999829528144208,
+      "confidence": 0.9999829528144208,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (98.0), which has a positive impact. Also important: attendance_percentage (95.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.98,
+          "value": 98.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.95,
+          "value": 95.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.35,
+          "value": 35.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:28.291396"
+    },
+    "timestamp": "2025-11-20T13:39:28.291396"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 39.0,
+      "attendance_percentage": 94.0,
+      "assignments_submitted": 13,
+      "class_participation": 8.0,
+      "total_score": 49.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.7966774414779962,
+      "confidence": 0.7866944886635754,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (94.0), which has a positive impact. Also important: total_score (49.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.94,
+          "value": 94.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.49,
+          "value": 49.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.39,
+          "value": 39.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:28.399363"
+    },
+    "timestamp": "2025-11-20T13:39:28.399363"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 7.0,
+      "attendance_percentage": 68.0,
+      "assignments_submitted": 3,
+      "class_participation": 9.0,
+      "total_score": 85.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9645069425054369,
+      "confidence": 0.9620404168018428,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (85.0), which has a positive impact. Also important: attendance_percentage (68.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.85,
+          "value": 85.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.68,
+          "value": 68.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "assignments_submitted",
+          "importance": 0.09,
+          "value": 9.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:28.503861"
+    },
+    "timestamp": "2025-11-20T13:39:28.503861"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 20.0,
+      "attendance_percentage": 56.0,
+      "assignments_submitted": 2,
+      "class_participation": 1.0,
+      "total_score": 96.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.8822156664800166,
+      "confidence": 0.8822156664800166,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (96.0), which has a positive impact. Also important: attendance_percentage (56.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.96,
+          "value": 96.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.56,
+          "value": 56.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.2,
+          "value": 20.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:28.602151"
+    },
+    "timestamp": "2025-11-20T13:39:28.602151"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 30.0,
+      "attendance_percentage": 75.0,
+      "assignments_submitted": 5,
+      "class_participation": 3.0,
+      "total_score": 58.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.8661724987718451,
+      "confidence": 0.8661724987718451,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (75.0), which has a positive impact. Also important: total_score (58.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.58,
+          "value": 58.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.3,
+          "value": 30.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:28.714667"
+    },
+    "timestamp": "2025-11-20T13:39:28.714667"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 10.0,
+      "attendance_percentage": 60.0,
+      "assignments_submitted": 6,
+      "class_participation": 9.0,
+      "total_score": 76.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9647036981758498,
+      "confidence": 0.9631100600017672,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (76.0), which has a positive impact. Also important: attendance_percentage (60.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.76,
+          "value": 76.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.1,
+          "value": 10.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:28.814075"
+    },
+    "timestamp": "2025-11-20T13:39:28.814075"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 5.0,
+      "attendance_percentage": 50.0,
+      "assignments_submitted": 9,
+      "class_participation": 8.0,
+      "total_score": 89.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9797314802244376,
+      "confidence": 0.9793245536604953,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (89.0), which has a positive impact. Also important: attendance_percentage (50.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.89,
+          "value": 89.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.5,
+          "value": 50.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.09,
+          "value": 9.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:28.919310"
+    },
+    "timestamp": "2025-11-20T13:39:28.919310"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 6.0,
+      "attendance_percentage": 60.0,
+      "assignments_submitted": 8,
+      "class_participation": 7.0,
+      "total_score": 69.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9606749914004657,
+      "confidence": 0.9575239923162924,
+      "explanation": "Predicted performance: C. The most influential factor is total_score (69.0), which has a positive impact. Also important: attendance_percentage (60.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.69,
+          "value": 69.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.08,
+          "value": 8.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:29.016041"
+    },
+    "timestamp": "2025-11-20T13:39:29.016041"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 7.0,
+      "attendance_percentage": 45.0,
+      "assignments_submitted": 7,
+      "class_participation": 2.0,
+      "total_score": 59.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.9962255527714176,
+      "confidence": 0.9961914173702223,
+      "explanation": "Predicted performance: D. The most influential factor is total_score (59.0), which has a positive impact. Also important: attendance_percentage (45.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.59,
+          "value": 59.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.45,
+          "value": 45.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.07,
+          "value": 7.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:29.104146"
+    },
+    "timestamp": "2025-11-20T13:39:29.104146"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 8.0,
+      "attendance_percentage": 45.0,
+      "assignments_submitted": 5,
+      "class_participation": 3.0,
+      "total_score": 86.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9674660918897229,
+      "confidence": 0.9611261729558979,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (86.0), which has a positive impact. Also important: attendance_percentage (45.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.86,
+          "value": 86.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.45,
+          "value": 45.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.08,
+          "value": 8.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:29.205303"
+    },
+    "timestamp": "2025-11-20T13:39:29.205303"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 9.0,
+      "attendance_percentage": 65.0,
+      "assignments_submitted": 0,
+      "class_participation": 6.0,
+      "total_score": 76.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9569428131838645,
+      "confidence": 0.950403639552545,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (76.0), which has a positive impact. Also important: attendance_percentage (65.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.76,
+          "value": 76.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.65,
+          "value": 65.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.09,
+          "value": 9.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:29.297966"
+    },
+    "timestamp": "2025-11-20T13:39:29.297966"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 0.0,
+      "attendance_percentage": 60.0,
+      "assignments_submitted": 4,
+      "class_participation": 6.0,
+      "total_score": 75.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9264440581440341,
+      "confidence": 0.9185090063043313,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (75.0), which has a positive impact. Also important: attendance_percentage (60.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "assignments_submitted",
+          "importance": 0.06,
+          "value": 6.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:29.388514"
+    },
+    "timestamp": "2025-11-20T13:39:29.388514"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 23.0,
+      "attendance_percentage": 45.0,
+      "assignments_submitted": 5,
+      "class_participation": 5.0,
+      "total_score": 59.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.8872877156424438,
+      "confidence": 0.8872877156424438,
+      "explanation": "Predicted performance: D. The most influential factor is total_score (59.0), which has a positive impact. Also important: attendance_percentage (45.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.59,
+          "value": 59.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.45,
+          "value": 45.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.23,
+          "value": 23.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:29.484120"
+    },
+    "timestamp": "2025-11-20T13:39:29.484120"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 25.0,
+      "attendance_percentage": 60.0,
+      "assignments_submitted": 2,
+      "class_participation": 2.0,
+      "total_score": 68.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9788569635255875,
+      "confidence": 0.9777619418403253,
+      "explanation": "Predicted performance: C. The most influential factor is total_score (68.0), which has a positive impact. Also important: attendance_percentage (60.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.68,
+          "value": 68.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.25,
+          "value": 25.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:29.590050"
+    },
+    "timestamp": "2025-11-20T13:39:29.590050"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 26.0,
+      "attendance_percentage": 85.0,
+      "assignments_submitted": 12,
+      "class_participation": 1.0,
+      "total_score": 76.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9763073568800829,
+      "confidence": 0.9756199642463671,
+      "explanation": "Predicted performance: B. The most influential factor is attendance_percentage (85.0), which has a positive impact. Also important: total_score (76.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.85,
+          "value": 85.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.76,
+          "value": 76.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.26,
+          "value": 26.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:29.685035"
+    },
+    "timestamp": "2025-11-20T13:39:29.685035"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 29.0,
+      "attendance_percentage": 89.0,
+      "assignments_submitted": 13,
+      "class_participation": 8.0,
+      "total_score": 94.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9999266552889076,
+      "confidence": 0.9999266552889076,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (94.0), which has a positive impact. Also important: attendance_percentage (89.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.94,
+          "value": 94.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.89,
+          "value": 89.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.29,
+          "value": 29.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:29.786052"
+    },
+    "timestamp": "2025-11-20T13:39:29.786052"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 28.0,
+      "attendance_percentage": 69.0,
+      "assignments_submitted": 16,
+      "class_participation": 9.0,
+      "total_score": 86.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9852880200166129,
+      "confidence": 0.9852880200166129,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (86.0), which has a positive impact. Also important: attendance_percentage (69.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.86,
+          "value": 86.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.69,
+          "value": 69.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.28,
+          "value": 28.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:29.879346"
+    },
+    "timestamp": "2025-11-20T13:39:29.879346"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 27.0,
+      "attendance_percentage": 70.0,
+      "assignments_submitted": 14,
+      "class_participation": 7.0,
+      "total_score": 59.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.7961109975362899,
+      "confidence": 0.7961109975362899,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (70.0), which has a positive impact. Also important: total_score (59.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.7,
+          "value": 70.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.59,
+          "value": 59.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.27,
+          "value": 27.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:29.982908"
+    },
+    "timestamp": "2025-11-20T13:39:29.982908"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 24.0,
+      "attendance_percentage": 75.0,
+      "assignments_submitted": 17,
+      "class_participation": 6.0,
+      "total_score": 58.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.7955361839481632,
+      "confidence": 0.7767149810724852,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (75.0), which has a positive impact. Also important: total_score (58.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.58,
+          "value": 58.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.24,
+          "value": 24.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:30.076535"
+    },
+    "timestamp": "2025-11-20T13:39:30.076535"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 35.0,
+      "attendance_percentage": 90.0,
+      "assignments_submitted": 15,
+      "class_participation": 3.0,
+      "total_score": 67.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9019557737330373,
+      "confidence": 0.8989357569590988,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (90.0), which has a positive impact. Also important: total_score (67.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.9,
+          "value": 90.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.67,
+          "value": 67.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.35,
+          "value": 35.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:30.172470"
+    },
+    "timestamp": "2025-11-20T13:39:30.172470"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 31.0,
+      "attendance_percentage": 96.0,
+      "assignments_submitted": 16,
+      "class_participation": 8.0,
+      "total_score": 74.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9241462566769881,
+      "confidence": 0.9229712283643237,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (96.0), which has a positive impact. Also important: total_score (74.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.96,
+          "value": 96.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.74,
+          "value": 74.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.31,
+          "value": 31.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:30.277170"
+    },
+    "timestamp": "2025-11-20T13:39:30.277170"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 36.0,
+      "attendance_percentage": 81.0,
+      "assignments_submitted": 9,
+      "class_participation": 9.0,
+      "total_score": 96.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9997747042891024,
+      "confidence": 0.9997747042891024,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (96.0), which has a positive impact. Also important: attendance_percentage (81.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.96,
+          "value": 96.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.81,
+          "value": 81.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.36,
+          "value": 36.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:30.384806"
+    },
+    "timestamp": "2025-11-20T13:39:30.384806"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 31.0,
+      "attendance_percentage": 59.0,
+      "assignments_submitted": 8,
+      "class_participation": 4.0,
+      "total_score": 85.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9640522554740591,
+      "confidence": 0.9635271037953046,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (85.0), which has a positive impact. Also important: attendance_percentage (59.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.85,
+          "value": 85.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.59,
+          "value": 59.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.31,
+          "value": 31.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:30.492854"
+    },
+    "timestamp": "2025-11-20T13:39:30.492854"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 39.0,
+      "attendance_percentage": 95.0,
+      "assignments_submitted": 7,
+      "class_participation": 5.0,
+      "total_score": 25.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.8084687877652833,
+      "confidence": 0.8084687877652833,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (95.0), which has a positive impact. Also important: weekly_self_study_hours (39.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.95,
+          "value": 95.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.39,
+          "value": 39.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.25,
+          "value": 25.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:30.583666"
+    },
+    "timestamp": "2025-11-20T13:39:30.583666"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 39.0,
+      "attendance_percentage": 80.0,
+      "assignments_submitted": 17,
+      "class_participation": 3.0,
+      "total_score": 57.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.8532578065904063,
+      "confidence": 0.8440026177485549,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (80.0), which has a positive impact. Also important: total_score (57.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.8,
+          "value": 80.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.57,
+          "value": 57.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.39,
+          "value": 39.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:30.685794"
+    },
+    "timestamp": "2025-11-20T13:39:30.685794"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 0.0,
+      "attendance_percentage": 60.0,
+      "assignments_submitted": 18,
+      "class_participation": 4.0,
+      "total_score": 95.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.8900442722476414,
+      "confidence": 0.8900442722476414,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (95.0), which has a positive impact. Also important: attendance_percentage (60.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.95,
+          "value": 95.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.18,
+          "value": 18.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:30.822897"
+    },
+    "timestamp": "2025-11-20T13:39:30.822897"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 6.0,
+      "attendance_percentage": 50.0,
+      "assignments_submitted": 19,
+      "class_participation": 5.0,
+      "total_score": 20.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.9452398588498656,
+      "confidence": 0.9452398588498656,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (50.0), which has a negative impact. Also important: total_score (20.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.5,
+          "value": 50.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.2,
+          "value": 20.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.19,
+          "value": 19.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:30.925770"
+    },
+    "timestamp": "2025-11-20T13:39:30.925770"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 2.0,
+      "attendance_percentage": 60.0,
+      "assignments_submitted": 12,
+      "class_participation": 6.0,
+      "total_score": 69.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9697484282610991,
+      "confidence": 0.9670835273435975,
+      "explanation": "Predicted performance: C. The most influential factor is total_score (69.0), which has a positive impact. Also important: attendance_percentage (60.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.69,
+          "value": 69.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.12,
+          "value": 12.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:31.042808"
+    },
+    "timestamp": "2025-11-20T13:39:31.042808"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 7.0,
+      "attendance_percentage": 65.0,
+      "assignments_submitted": 13,
+      "class_participation": 9.0,
+      "total_score": 33.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.852171050892496,
+      "confidence": 0.852171050892496,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (65.0), which has a positive impact. Also important: total_score (33.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.65,
+          "value": 65.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.33,
+          "value": 33.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.13,
+          "value": 13.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:31.147842"
+    },
+    "timestamp": "2025-11-20T13:39:31.147842"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 1.0,
+      "attendance_percentage": 46.0,
+      "assignments_submitted": 16,
+      "class_participation": 8.0,
+      "total_score": 67.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9512562172860766,
+      "confidence": 0.9495627484106546,
+      "explanation": "Predicted performance: C. The most influential factor is total_score (67.0), which has a positive impact. Also important: attendance_percentage (46.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.67,
+          "value": 67.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.46,
+          "value": 46.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.16,
+          "value": 16.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:31.255195"
+    },
+    "timestamp": "2025-11-20T13:39:31.255195"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 36.0,
+      "attendance_percentage": 90.0,
+      "assignments_submitted": 14,
+      "class_participation": 7.0,
+      "total_score": 57.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.7962182198900356,
+      "confidence": 0.7862352670756148,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (90.0), which has a positive impact. Also important: total_score (57.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.9,
+          "value": 90.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.57,
+          "value": 57.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.36,
+          "value": 36.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:31.362745"
+    },
+    "timestamp": "2025-11-20T13:39:31.362745"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 9.0,
+      "attendance_percentage": 65.0,
+      "assignments_submitted": 15,
+      "class_participation": 6.0,
+      "total_score": 59.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.8995733853958424,
+      "confidence": 0.8995733853958424,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (65.0), which has a positive impact. Also important: total_score (59.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.65,
+          "value": 65.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.59,
+          "value": 59.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.15,
+          "value": 15.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:31.461245"
+    },
+    "timestamp": "2025-11-20T13:39:31.461245"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 10.0,
+      "attendance_percentage": 75.0,
+      "assignments_submitted": 16,
+      "class_participation": 3.0,
+      "total_score": 49.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.9656366088745189,
+      "confidence": 0.9656366088745189,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (75.0), which has a positive impact. Also important: total_score (49.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.49,
+          "value": 49.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.16,
+          "value": 16.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:31.561297"
+    },
+    "timestamp": "2025-11-20T13:39:31.561297"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 11.0,
+      "attendance_percentage": 65.0,
+      "assignments_submitted": 15,
+      "class_participation": 2.0,
+      "total_score": 10.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.9767652640151125,
+      "confidence": 0.9760431984495387,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (65.0), which has a positive impact. Also important: class_participation (15.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.65,
+          "value": 65.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.15,
+          "value": 15.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.11,
+          "value": 11.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:31.670368"
+    },
+    "timestamp": "2025-11-20T13:39:31.670368"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 15.0,
+      "attendance_percentage": 65.0,
+      "assignments_submitted": 16,
+      "class_participation": 4.0,
+      "total_score": 80.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.953533599857474,
+      "confidence": 0.9528556532187062,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (80.0), which has a positive impact. Also important: attendance_percentage (65.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.8,
+          "value": 80.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.65,
+          "value": 65.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "class_participation",
+          "importance": 0.16,
+          "value": 16.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:31.779671"
+    },
+    "timestamp": "2025-11-20T13:39:31.779671"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 13.0,
+      "attendance_percentage": 75.0,
+      "assignments_submitted": 13,
+      "class_participation": 5.0,
+      "total_score": 56.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.852198064712312,
+      "confidence": 0.852198064712312,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (75.0), which has a positive impact. Also important: total_score (56.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.56,
+          "value": 56.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.13,
+          "value": 13.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:31.886194"
+    },
+    "timestamp": "2025-11-20T13:39:31.886194"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 15.0,
+      "attendance_percentage": 78.0,
+      "assignments_submitted": 14,
+      "class_participation": 8.0,
+      "total_score": 59.0
+    },
+    "prediction": {
+      "prediction": "D",
+      "probability": 0.7824255375871806,
+      "confidence": 0.7824255375871806,
+      "explanation": "Predicted performance: D. The most influential factor is attendance_percentage (78.0), which has a positive impact. Also important: total_score (59.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.78,
+          "value": 78.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.59,
+          "value": 59.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.15,
+          "value": 15.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:32.051603"
+    },
+    "timestamp": "2025-11-20T13:39:32.051603"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 19.0,
+      "attendance_percentage": 45.0,
+      "assignments_submitted": 15,
+      "class_participation": 7.0,
+      "total_score": 75.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9763090505438657,
+      "confidence": 0.9761225972826945,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (75.0), which has a positive impact. Also important: attendance_percentage (45.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.75,
+          "value": 75.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.45,
+          "value": 45.0,
+          "impact": "negative"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.19,
+          "value": 19.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:32.160300"
+    },
+    "timestamp": "2025-11-20T13:39:32.160300"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 30.0,
+      "attendance_percentage": 55.0,
+      "assignments_submitted": 10,
+      "class_participation": 6.0,
+      "total_score": 76.0
+    },
+    "prediction": {
+      "prediction": "B",
+      "probability": 0.9872420235068462,
+      "confidence": 0.987068509750167,
+      "explanation": "Predicted performance: B. The most influential factor is total_score (76.0), which has a positive impact. Also important: attendance_percentage (55.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.76,
+          "value": 76.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.55,
+          "value": 55.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.3,
+          "value": 30.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:32.267085"
+    },
+    "timestamp": "2025-11-20T13:39:32.267085"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 25.0,
+      "attendance_percentage": 60.0,
+      "assignments_submitted": 12,
+      "class_participation": 9.0,
+      "total_score": 73.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9289044846807301,
+      "confidence": 0.9289044846807301,
+      "explanation": "Predicted performance: C. The most influential factor is total_score (73.0), which has a positive impact. Also important: attendance_percentage (60.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.73,
+          "value": 73.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.6,
+          "value": 60.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.25,
+          "value": 25.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:32.372507"
+    },
+    "timestamp": "2025-11-20T13:39:32.372507"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 15.0,
+      "attendance_percentage": 65.0,
+      "assignments_submitted": 10,
+      "class_participation": 8.0,
+      "total_score": 72.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9237010778207859,
+      "confidence": 0.9151382018473871,
+      "explanation": "Predicted performance: C. The most influential factor is total_score (72.0), which has a positive impact. Also important: attendance_percentage (65.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.72,
+          "value": 72.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.65,
+          "value": 65.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.15,
+          "value": 15.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:32.467418"
+    },
+    "timestamp": "2025-11-20T13:39:32.467418"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 15.0,
+      "attendance_percentage": 78.0,
+      "assignments_submitted": 3,
+      "class_participation": 7.0,
+      "total_score": 73.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9432885621126887,
+      "confidence": 0.9372324806157173,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (78.0), which has a positive impact. Also important: total_score (73.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.78,
+          "value": 78.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.73,
+          "value": 73.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.15,
+          "value": 15.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:32.568086"
+    },
+    "timestamp": "2025-11-20T13:39:32.568086"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 28.0,
+      "attendance_percentage": 80.0,
+      "assignments_submitted": 6,
+      "class_participation": 3.0,
+      "total_score": 95.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 0.9956089307225996,
+      "confidence": 0.9956089307225996,
+      "explanation": "Predicted performance: A. The most influential factor is total_score (95.0), which has a positive impact. Also important: attendance_percentage (80.0).",
+      "shap_summary": [
+        {
+          "feature": "total_score",
+          "importance": 0.95,
+          "value": 95.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.8,
+          "value": 80.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.28,
+          "value": 28.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:32.658633"
+    },
+    "timestamp": "2025-11-20T13:39:32.658633"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 36.0,
+      "attendance_percentage": 95.0,
+      "assignments_submitted": 2,
+      "class_participation": 5.0,
+      "total_score": 90.0
+    },
+    "prediction": {
+      "prediction": "A",
+      "probability": 1.0,
+      "confidence": 1.0,
+      "explanation": "Predicted performance: A. The most influential factor is attendance_percentage (95.0), which has a positive impact. Also important: total_score (90.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.95,
+          "value": 95.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.9,
+          "value": 90.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.36,
+          "value": 36.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:32.760009"
+    },
+    "timestamp": "2025-11-20T13:39:32.760009"
+  },
+  {
+    "features": {
+      "weekly_self_study_hours": 25.0,
+      "attendance_percentage": 92.0,
+      "assignments_submitted": 5,
+      "class_participation": 8.0,
+      "total_score": 69.0
+    },
+    "prediction": {
+      "prediction": "C",
+      "probability": 0.9576605734315329,
+      "confidence": 0.9576605734315329,
+      "explanation": "Predicted performance: C. The most influential factor is attendance_percentage (92.0), which has a positive impact. Also important: total_score (69.0).",
+      "shap_summary": [
+        {
+          "feature": "attendance_percentage",
+          "importance": 0.92,
+          "value": 92.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "total_score",
+          "importance": 0.69,
+          "value": 69.0,
+          "impact": "positive"
+        },
+        {
+          "feature": "weekly_self_study_hours",
+          "importance": 0.25,
+          "value": 25.0,
+          "impact": "negative"
+        }
+      ],
+      "timestamp": "2025-11-20T13:39:32.869760"
+    },
+    "timestamp": "2025-11-20T13:39:32.869760"
   }
 ]

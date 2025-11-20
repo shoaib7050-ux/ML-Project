@@ -7,12 +7,19 @@ from typing import List, Optional
 import os
 import json
 import requests
+from pathlib import Path
 
 # Load environment variables from .env file FIRST
 try:
     from dotenv import load_dotenv
-    load_dotenv()
-    print("[CHATBOT] ✓ Environment variables loaded")
+    
+    # Get the directory where this file is located
+    current_dir = Path(__file__).parent
+    env_path = current_dir / '.env'
+    
+    # Load .env file
+    load_dotenv(dotenv_path=env_path)
+    print(f"[CHATBOT] ✓ Environment variables loaded from {env_path}")
 except ImportError:
     print("[CHATBOT] ⚠ python-dotenv not installed")
 except Exception as e:
@@ -135,6 +142,8 @@ async def chat(request: ChatRequest):
     Chat with AI assistant about student predictions using Gemini or OpenRouter
     """
     print(f"\n[CHAT] Received message: {request.message[:50]}...")
+    print(f"[CHAT] GEMINI_AVAILABLE: {GEMINI_AVAILABLE}")
+    print(f"[CHAT] OPENROUTER_API_KEY present: {bool(OPENROUTER_API_KEY)}")
     
     if not GEMINI_AVAILABLE and not OPENROUTER_API_KEY:
         print("[CHAT] ERROR: No API key configured")
@@ -183,7 +192,7 @@ User: {request.message}
 """
         
         # Generate response using Gemini
-        # Use gemini-2.5-flash which is available and fast
+        # Use gemini-2.5-flash which is stable and fast
         model = genai.GenerativeModel('gemini-2.5-flash')
         response = model.generate_content(full_prompt)
         ai_response = response.text
