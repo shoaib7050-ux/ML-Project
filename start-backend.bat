@@ -2,7 +2,7 @@
 echo Starting Student Performance Predictor Backend...
 echo.
 
-cd backend
+cd 2-backend
 
 echo Checking if virtual environment exists...
 if not exist venv (
@@ -23,3 +23,5 @@ echo Press Ctrl+C to stop
 echo.
 
 uvicorn main:app --reload --port 8000
+
+cd ..

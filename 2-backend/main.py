@@ -20,11 +20,17 @@ except ImportError:
 
 from sklearn.calibration import CalibratedClassifierCV
 
+# Import chatbot router
+from chatbot import router as chatbot_router
+
 app = FastAPI(
     title="Student Performance Predictor API",
     description="ML-powered student performance prediction with explainability",
     version="1.0.0"
 )
+
+# Include chatbot router
+app.include_router(chatbot_router, prefix="/api", tags=["chatbot"])
 
 # CORS configuration
 app.add_middleware(

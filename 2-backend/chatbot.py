@@ -20,15 +20,33 @@ except Exception as e:
 
 router = APIRouter()
 
-# Configure OpenRouter
+# Try to import and configure Gemini
+GEMINI_AVAILABLE = False
+genai = None
+try:
+    import google.generativeai as genai
+    GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+    if GEMINI_API_KEY:
+        genai.configure(api_key=GEMINI_API_KEY)
+        GEMINI_AVAILABLE = True
+        print(f"[CHATBOT] ✓ Gemini API Key found: {GEMINI_API_KEY[:10]}...{GEMINI_API_KEY[-5:]}")
+        print("[CHATBOT] ✓ Using Google Gemini API")
+    else:
+        print("[CHATBOT] ✗ Gemini API Key NOT found")
+except ImportError:
+    print("[CHATBOT] ⚠ google-generativeai not installed")
+except Exception as e:
+    print(f"[CHATBOT] ⚠ Error configuring Gemini: {e}")
+
+# Fallback to OpenRouter if Gemini not available
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "")
 OPENROUTER_API_URL = "https://openrouter.ai/api/v1/chat/completions"
 
-if OPENROUTER_API_KEY:
+if not GEMINI_AVAILABLE and OPENROUTER_API_KEY:
     print(f"[CHATBOT] ✓ OpenRouter API Key found: {OPENROUTER_API_KEY[:15]}...{OPENROUTER_API_KEY[-5:]}")
-    print("[CHATBOT] ✓ Using OpenRouter API")
-else:
-    print("[CHATBOT] ✗ OpenRouter API Key NOT found in environment variables")
+    print("[CHATBOT] ✓ Using OpenRouter API as fallback")
+elif not GEMINI_AVAILABLE and not OPENROUTER_API_KEY:
+    print("[CHATBOT] ✗ No API Key configured (neither Gemini nor OpenRouter)")
 
 # System prompt for the chatbot
 SYSTEM_PROMPT = """You are an AI assistant specialized in student performance prediction and academic analytics. 
@@ -114,17 +132,79 @@ def format_context(context: dict) -> str:
 @router.post("/chat", response_model=ChatResponse)
 async def chat(request: ChatRequest):
     """
-    Chat with AI assistant about student predictions using OpenRouter
+    Chat with AI assistant about student predictions using Gemini or OpenRouter
     """
     print(f"\n[CHAT] Received message: {request.message[:50]}...")
     
-    if not OPENROUTER_API_KEY:
-        print("[CHAT] ERROR: OpenRouter API key not configured")
+    if not GEMINI_AVAILABLE and not OPENROUTER_API_KEY:
+        print("[CHAT] ERROR: No API key configured")
         raise HTTPException(
             status_code=503,
-            detail="OpenRouter API key not configured. Please set OPENROUTER_API_KEY in .env file."
+            detail="AI API key not configured. Please set GEMINI_API_KEY or OPENROUTER_API_KEY in .env file."
         )
     
+    try:
+        # Use Gemini if available
+        if GEMINI_AVAILABLE:
+            return await chat_with_gemini(request)
+        else:
+            return await chat_with_openrouter(request)
+    
+    except Exception as e:
+        print(f"[CHAT] ERROR: {str(e)}")
+        import traceback
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=f"Chat error: {str(e)}")
+
+
+async def chat_with_gemini(request: ChatRequest):
+    """Chat using Google Gemini API"""
+    print("[CHAT] Using Gemini API")
+    
+    try:
+        # Build conversation context
+        context_str = format_context(request.context) if request.context else ""
+        
+        # Build conversation history
+        conversation_history = ""
+        for msg in request.history[-5:]:  # Keep last 5 messages
+            role = "User" if msg.role == "user" else "Assistant"
+            conversation_history += f"{role}: {msg.content}\n\n"
+        
+        # Create full prompt
+        full_prompt = f"""{SYSTEM_PROMPT}
+
+{context_str}
+
+Previous conversation:
+{conversation_history}
+
+User: {request.message}
+"""
+        
+        # Generate response using Gemini
+        # Use gemini-2.5-flash which is available and fast
+        model = genai.GenerativeModel('gemini-2.5-flash')
+        response = model.generate_content(full_prompt)
+        ai_response = response.text
+        print(f"[CHAT] Successfully used model: gemini-2.5-flash")
+        
+        print(f"[CHAT] Gemini response received: {len(ai_response)} characters")
+        
+        from datetime import datetime
+        return ChatResponse(
+            response=ai_response,
+            timestamp=datetime.now().isoformat()
+        )
+    
+    except Exception as e:
+        print(f"[CHAT] Gemini ERROR: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"Gemini API error: {str(e)}")
+
+
+async def chat_with_openrouter(request: ChatRequest):
+    """Chat using OpenRouter API"""
+    print("[CHAT] Using OpenRouter API")
     print(f"[CHAT] API Key present: {OPENROUTER_API_KEY[:15]}...")
     
     try:
@@ -200,22 +280,32 @@ async def chat(request: ChatRequest):
     except requests.exceptions.RequestException as e:
         print(f"[CHAT] ERROR: Request failed: {str(e)}")
         raise HTTPException(status_code=500, detail=f"Network error: {str(e)}")
-    except Exception as e:
-        print(f"[CHAT] ERROR: {str(e)}")
-        import traceback
-        traceback.print_exc()
-        raise HTTPException(status_code=500, detail=f"Chat error: {str(e)}")
 
 
 @router.get("/chat/health")
 async def chat_health():
     """Check if chatbot is available"""
-    return {
-        "available": bool(OPENROUTER_API_KEY),
-        "provider": "OpenRouter",
-        "api_key_configured": bool(OPENROUTER_API_KEY),
-        "model": "mistralai/mistral-7b-instruct:free"
-    }
+    if GEMINI_AVAILABLE:
+        return {
+            "available": True,
+            "provider": "Google Gemini",
+            "api_key_configured": True,
+            "model": "gemini-2.0-flash-exp"
+        }
+    elif OPENROUTER_API_KEY:
+        return {
+            "available": True,
+            "provider": "OpenRouter",
+            "api_key_configured": True,
+            "model": "mistralai/mistral-7b-instruct:free"
+        }
+    else:
+        return {
+            "available": False,
+            "provider": "None",
+            "api_key_configured": False,
+            "model": None
+        }
 
 
 @router.post("/chat/suggestions")
